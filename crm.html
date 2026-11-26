@@ -492,6 +492,7 @@
       'Mesurez': ['Performance Review & 1:1', 'DEI Dashboard', 'RSE & Volontariat', 'Microlearning'],
       'Activez': ['Boîte à Idées', 'Ideation Machine', 'Hackathon Interne', 'Ambassador Boost', 'Random Coffee Match'],
       'Gamifiez': ['Quiz Team Building', 'Défis Bien-être & Sportifs', 'Reconnaissance & Récompenses', 'Thank You Plugin', 'Secret Santa', 'Pronostics Sportifs'],
+      'Votez': ["Vote électronique d'entreprise"],
       'Autre': ['App Sur Mesure', 'Multi-produits', 'Autre']
     };
 
@@ -559,7 +560,7 @@
 
       var toImport = (subs.data || []).filter(function(s) { return !known[s.id] && s.email; })
         .map(function(s) {
-          return {
+          var row = {
             submission_id: s.id,
             prenom: s.prenom, nom: s.nom, email: s.email,
             entreprise: s.entreprise, taille_entreprise: s.taille_entreprise,
@@ -567,6 +568,9 @@
             source: 'formulaire', stage: 'nouveau',
             created_at: s.created_at
           };
+          // Les formulaires de la page Pulse Vote préfixent leur message par « [Pulse Vote] »
+          if (/^\[Pulse Vote\]/.test(s.message || '')) row.produit = "Vote électronique d'entreprise";
+          return row;
         });
       if (!toImport.length) return 0;
 

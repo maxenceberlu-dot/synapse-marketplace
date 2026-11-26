@@ -13,6 +13,7 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 - [Pronostics Football](https://www.pulsework.app/pronostic-football-entreprise.html): Application de pronostics sportifs pour federer les equipes autour d'evenements sportifs (Coupe du Monde 2026, Roland-Garros, 6 Nations).
 - [Quiz Team Building](https://www.pulsework.app/quiz-team-building-entreprise.html): Quiz interactifs pour renforcer la cohesion d'equipe et l'apprentissage. Personnalisables selon votre culture d'entreprise.
 - [Defi Sportif Bien-etre](https://www.pulsework.app/defi-sportif-bien-etre-entreprise.html): Challenges bien-etre et sportifs pour ameliorer la QVCT (Qualite de Vie et Conditions de Travail).
+- [Pulse Vote electronique d'entreprise](https://www.pulsework.app/vote-electronique-cse.html): Plateforme de vote electronique 100 % en ligne pour les elections du CSE (deux tours, colleges, titulaires et suppleants, ratures), les votes a bulletin secret des elus en seance et les referendums d'entreprise. Secret du vote garanti (fichier des electeurs et urne separes, bulletin chiffre), conforme au Code du travail (L2314-26, R2314-5 et suivants) et a la recommandation CNIL du 25 avril 2019, donnees hebergees en France. Proces-verbaux Cerfa generes a la cloture. Tarif sur devis.
 
 ## Applications Complementaires
 

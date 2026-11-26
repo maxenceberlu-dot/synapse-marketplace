@@ -657,7 +657,7 @@
     .feature-card--app:hover h3 a { color: var(--accent-1); }
     .feature-card--app:hover .app-go { gap: 11px; }
   </style>
-  <link rel="stylesheet" href="/assets/css/nav-shared.css?v=2">
+  <link rel="stylesheet" href="/assets/css/nav-shared.css?v=3">
 <link rel="stylesheet" href="/theme.css">
 <script src="/theme.js"></script>
 </head>
@@ -709,6 +709,11 @@
         <button type="button" aria-expanded="false" aria-haspopup="true">Produit <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="nav-dropdown">
           <div class="nav-dropdown-inner" style="min-width: 900px;">
+            <a href="/vote-electronique-cse.html" class="nav-dropdown-featured">
+              <span class="nav-featured-badge">Nouveau</span>
+              <span class="nav-featured-text"><strong>Pulse Vote électronique d'entreprise</strong><span>Élections CSE, votes en séance et référendums 100&nbsp;% en ligne</span></span>
+              <svg class="nav-featured-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
             <div class="nav-dropdown-categories">
               <div class="nav-dropdown-category">
                 <div class="nav-dropdown-section-title">Écoutez</div>
@@ -991,6 +996,19 @@
     </div>
   </section>
 
+  <!-- Pulse Vote : élections du CSE en ligne -->
+  <section class="section">
+    <div style="border:1px solid rgba(108,92,231,0.3);background:linear-gradient(120deg,rgba(108,92,231,0.08),rgba(232,67,147,0.06));border-radius:20px;padding:36px 32px;">
+      <span style="display:inline-block;font-size:0.7rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,#6c5ce7,#e84393);padding:5px 12px;border-radius:999px;">Nouveau · Pulse Vote</span>
+      <h2 style="margin-top:14px;">Élections du CSE : passez au vote 100&nbsp;% en ligne</h2>
+      <p>Pulse Vote organise vos élections professionnelles, les votes des élus en séance et vos référendums sur une plateforme sécurisée : <strong>secret du vote garanti, conforme au Code du travail et à la recommandation de la CNIL, données hébergées en France</strong>. Les salariés votent depuis leur smartphone ou leur ordinateur, sans application à installer, et les résultats et procès-verbaux sont générés à la clôture.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;">
+        <a href="/vote-electronique-cse.html" class="btn btn-primary" style="padding: 14px 28px; font-size: 0.95rem;">Découvrir Pulse Vote</a>
+        <a href="/vote-electronique-cse.html#demo" class="btn btn-ghost" style="padding: 14px 28px; font-size: 0.95rem;">Organiser une démo</a>
+      </div>
+    </div>
+  </section>
+
   <!-- Différenciation vs plateformes d'avantages -->
   <section class="section">
     <h2>Pulse ou une plateforme d'avantages (Swile, Leeto…) ? Les deux.</h2>
@@ -1161,6 +1179,6 @@
   </footer>
 
 <script src="/pulse-analytics.js" defer></script>
-<script src="/assets/js/nav-shared.js?v=2" defer></script>
+<script src="/assets/js/nav-shared.js?v=3" defer></script>
 </body>
 </html>

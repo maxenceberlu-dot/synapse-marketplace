@@ -267,6 +267,13 @@ Pulse aide les CSE (ex-comites d'entreprise) a animer, ecouter et engager les sa
 
 ---
 
+### Pulse Vote electronique d'entreprise (elections CSE)
+**URL** : https://www.pulsework.app/vote-electronique-cse.html
+
+Vote electronique 100 % en ligne pour les elections professionnelles du CSE (deux tours, colleges, titulaires et suppleants, ratures, controle de la representation equilibree femmes-hommes des listes), les votes a bulletin secret des elus en seance (y compris en visioconference), les referendums d'entreprise et les consultations des salaries. Fichier des electeurs et urne separes, bulletin chiffre, cles de depouillement remises aux membres du bureau de vote, identifiants transmis par e-mail et SMS. Conforme au Code du travail (L2314-26, R2314-5 et suivants) et a la recommandation de la CNIL du 25 avril 2019. Calcul automatique des sieges, du quorum et de la representativite, proces-verbaux Cerfa generes a la cloture. Donnees hebergees en France. Tarif sur devis (expertise independante, assistance pendant le scrutin et formation du bureau de vote incluses).
+
+---
+
 ### Pronostics Sportifs (toutes disciplines)
 **URL** : https://www.pulsework.app/pronostics-sportifs-entreprise.html
 
