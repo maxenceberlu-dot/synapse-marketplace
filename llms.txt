@@ -42,12 +42,12 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 
 ## Alternatives & Comparatifs
 
-- [Alternative à Officevibe](https://www.pulsework.app/alternative-officevibe.html): Pulse vs Officevibe (Workleap). Alternative française tout-en-un : pulse surveys, 360°, reconnaissance, employee advocacy. Hébergement en France, RGPD, tarif transparent.
-- [Alternative à Supermood](https://www.pulsework.app/alternative-supermood.html): Pulse vs Supermood. Périmètre fonctionnel plus large et tarif plus accessible pour les ETI et PME, là où Supermood cible les grands comptes.
-- [Alternative à Culture Amp](https://www.pulsework.app/alternative-culture-amp.html): Pulse vs Culture Amp. Alternative française 30-50% moins chère, hébergement en France, déploiement nettement plus rapide que les 8-16 semaines habituelles chez Culture Amp, 360° inclus sans surcoût.
+- [Alternative à Officevibe](https://www.pulsework.app/alternative-officevibe.html): Pulse vs Officevibe (Workleap). Alternative française tout-en-un : pulse surveys, 360°, reconnaissance, employee advocacy. Hébergement en France, RGPD, tarif sur devis.
+- [Alternative à Supermood](https://www.pulsework.app/alternative-supermood.html): Pulse vs Supermood. Périmètre fonctionnel plus large, pensé pour les PME et ETI comme pour les grands comptes.
+- [Alternative à Culture Amp](https://www.pulsework.app/alternative-culture-amp.html): Pulse vs Culture Amp. Alternative française hébergée en France, déploiement nettement plus rapide que les 8-16 semaines habituelles chez Culture Amp, 360° inclus sans surcoût.
 - [Alternative à Bleexo](https://www.pulsework.app/alternative-bleexo.html): Pulse vs Bleexo. Alternative française plus large (advocacy, Random Coffee, hackathons) et accessible aux PME/ETI.
-- [Alternative à Leapsome](https://www.pulsework.app/alternative-leapsome.html): Pulse vs Leapsome. Alternative française à la plateforme performance management de Berlin : 360° inclus, support français, tarif accessible.
-- [Prix Plateformes Engagement Comparatif](https://www.pulsework.app/blog/prix-plateforme-engagement-comparatif-officevibe-supermood.html): Tarifs réels Officevibe, Supermood, Culture Amp, Leapsome et Pulse comparés (2026).
+- [Alternative à Leapsome](https://www.pulsework.app/alternative-leapsome.html): Pulse vs Leapsome. Alternative française à la plateforme performance management de Berlin : 360° inclus, support en français.
+- [Prix Plateformes Engagement Comparatif](https://www.pulsework.app/blog/prix-plateforme-engagement-comparatif-officevibe-supermood.html): Tarifs publics d'Officevibe, Supermood, Culture Amp et Leapsome comparés (2026) ; Pulse sur devis.
 
 ## Blog & Ressources
 
@@ -56,11 +56,11 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 - [Enquete pulse : le guide complet](https://www.pulsework.app/blog/enquete-pulse-guide.html): Definition de l'enquete pulse (pulse survey), difference avec le barometre social et l'eNPS, frequence, nombre de questions, taux de participation, methode en etapes.
 - [Modele de questionnaire d'enquete pulse](https://www.pulsework.app/modeles/questionnaire-enquete-pulse.html): Banque de 70 questions classees par theme et 3 questionnaires prets a l'emploi pour sondage collaborateurs, version Word.
 - [Sondage anonyme des salaries et RGPD](https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html): Garantir l'anonymat d'un sondage collaborateurs (seuil de repondants, commentaires libres, recoupements) et respecter le RGPD (information, conservation, sous-traitant, CSE).
-- [Prix Plateformes Engagement Comparatif](https://www.pulsework.app/blog/prix-plateforme-engagement-comparatif-officevibe-supermood.html): Tarifs reels Officevibe, Supermood, Culture Amp, Leapsome et Pulse compares (2026).
+- [Prix Plateformes Engagement Comparatif](https://www.pulsework.app/blog/prix-plateforme-engagement-comparatif-officevibe-supermood.html): Tarifs publics d'Officevibe, Supermood, Culture Amp et Leapsome comparés (2026) ; Pulse sur devis.
 - [Performance Review & 1:1 Guide DRH](https://www.pulsework.app/blog/performance-review-1on1-meetings-guide-drh.html): Guide pratique 2026 pour structurer les entretiens annuels, semestriels et 1:1 hebdo. Methode, calendrier, templates, comparatif d'outils.
 - [Reconnaissance Comparatif 7 Outils](https://www.pulsework.app/blog/reconnaissance-collaborateurs-bonusly-alternative-comparatif.html): Programmes de reconnaissance peer-to-peer : pourquoi c'est le 2e levier d'engagement, 7 outils compares (Bonusly, Pulse, Achievers, etc.) et calcul de ROI.
 - [RSE Volontariat & CSRD](https://www.pulsework.app/blog/rse-volontariat-collaborateurs-csrd-guide.html): Engagement RSE et volontariat des collaborateurs : ce que la directive CSRD oblige a publier en 2026, types de volontariat, comment lancer un programme.
-- [Microlearning Guide Pratique](https://www.pulsework.app/blog/microlearning-formation-continue-collaborateurs-guide.html): Pourquoi le microlearning est 5x plus efficace qu'un e-learning classique : definition scientifique, cas d'usage RGPD/cyber/valeurs, outils.
+- [Microlearning Guide Pratique](https://www.pulsework.app/blog/microlearning-formation-continue-collaborateurs-guide.html): Pourquoi le microlearning complète l'e-learning classique : definition scientifique, cas d'usage RGPD/cyber/valeurs, outils.
 - [DEI Diversite Equite Inclusion CSRD](https://www.pulsework.app/blog/diversite-equite-inclusion-dei-csrd-guide-drh.html): Guide DEI complet pour DRH : definitions, ce que la CSRD oblige a publier, mesure de l'inclusion (Inclusion Index), animation des ERG, plan d'action 12 mois.
 - [Animation Coupe du Monde 2026 en entreprise : checklist DRH](https://www.pulsework.app/blog/animation-coupe-du-monde-2026-entreprise-checklist-drh.html): Retour d'expérience et checklist pour animer un grand événement sportif en entreprise (budget, plateforme, communication, RGPD). Réutilisable pour la Ligue des Champions et les prochains évènements.
 - [Guide Gamification Entreprise](https://www.pulsework.app/blog/gamification-entreprise-guide.html): Comment utiliser la gamification pour booster l'engagement et la productivite en entreprise.

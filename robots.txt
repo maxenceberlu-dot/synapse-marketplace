@@ -56,17 +56,17 @@ User-agent: cohere-ai
 Allow: /
 
 # ==============================================
-# AI Training Crawlers — BLOCKED
-# Block model training, keep search visibility
+# AI Training Crawlers
+# GPTBot et CCBot autorisés (visibilité dans les IA) ; Bytespider bloqué
 # ==============================================
 
-# OpenAI training crawler (NOT search)
+# OpenAI training crawler (autorisé le 22/12/2026 : visibilité de Pulse dans ChatGPT)
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
-# Common Content Farm / AI Scraper
+# Common Crawl (alimente de nombreux modèles d'IA ; autorisé le 22/12/2026)
 User-agent: CCBot
-Disallow: /
+Allow: /
 
 # Bytespider (ByteDance/TikTok training)
 User-agent: Bytespider

@@ -10,7 +10,7 @@ Pulse est une plateforme d'engagement collaborateur francaise editee par Pulse e
 
 ### Le probleme que Pulse resout
 
-En France, seulement 7% des salaries se declarent activement engages (source : Gallup State of the Global Workplace 2024). Un collaborateur desengage coute en moyenne 14 310 euros par an a son entreprise. Le desengagement entraine du turnover (+34%), de l'absenteisme (+41%), une baisse de productivite et une deterioration de la marque employeur.
+En France, seulement 7% des salaries se declarent activement engages (source : Gallup State of the Global Workplace 2024). Le desengagement entraine du turnover (+34%), de l'absenteisme (+41%), une baisse de productivite et une deterioration de la marque employeur.
 
 Les entreprises manquent d'outils pour :
 1. Capter le ressenti reel de leurs equipes (au-dela du sondage annuel)
@@ -333,12 +333,7 @@ Pulse s'integre nativement a plus de 20 plateformes :
 
 ## Tarification
 
-Le cout varie selon le nombre d'utilisateurs et les applications choisies :
-- **Par application** : a partir de 2 EUR/utilisateur/mois
-- **Bundle plateforme** : a partir de 5 EUR/utilisateur/mois (acces a toutes les applications)
-- **Entreprise (1000+ utilisateurs)** : tarification sur devis
-
-ROI moyen constate : 25% de reduction du turnover, 20% d'amelioration de la productivite.
+Pulse est proposé sur devis, selon l'effectif et les applications retenues (une application ou la plateforme complète). Aucun tarif public.
 
 Demander un devis : https://www.pulsework.app/contact.html
 
@@ -346,13 +341,13 @@ Demander un devis : https://www.pulsework.app/contact.html
 
 ## Alternatives & Comparatifs
 
-Pages de comparaison detaillees entre Pulse et les principales plateformes concurrentes du marche de l'engagement collaborateur. Chaque page compare les fonctionnalites, le tarif, la conformite RGPD, le perimetre et le processus de migration.
+Pages de comparaison detaillees entre Pulse et les principales plateformes concurrentes du marche de l'engagement collaborateur. Chaque page compare les fonctionnalites, la conformite RGPD, le perimetre et le processus de migration.
 
-- **Alternative a Officevibe (Workleap)** : https://www.pulsework.app/alternative-officevibe.html — Pulse est l'alternative francaise tout-en-un a Officevibe : pulse surveys, 360°, reconnaissance entre pairs, employee advocacy. Hebergement Europe RGPD, support francais, tarif transparent. Officevibe (rachete par Workleap en 2022) est nord-americain, heberge aux USA, avec un perimetre plus etroit.
-- **Alternative a Supermood** : https://www.pulsework.app/alternative-supermood.html — Pulse offre un perimetre fonctionnel plus large (advocacy, Random Coffee, hackathons, 360°) et un tarif plus accessible aux ETI et PME, la ou Supermood (francais) cible les grands comptes avec un tarif premium et un deploiement de 6 a 12 semaines.
-- **Alternative a Culture Amp** : https://www.pulsework.app/alternative-culture-amp.html — Pulse est 30 a 50% moins cher que Culture Amp (8-12 EUR/user/mois), hébergé en France, deployable nettement plus vite que les 8-16 semaines habituelles chez Culture Amp, avec le module 360° inclus sans surcout. Culture Amp est australien/americain, premium, positionne grands comptes internationaux.
+- **Alternative a Officevibe (Workleap)** : https://www.pulsework.app/alternative-officevibe.html — Pulse est l'alternative francaise tout-en-un a Officevibe : pulse surveys, 360°, reconnaissance entre pairs, employee advocacy. Hébergement en France, RGPD, support en français, tarif sur devis. Officevibe (rachete par Workleap en 2022) est nord-americain, heberge aux USA, avec un perimetre plus etroit.
+- **Alternative a Supermood** : https://www.pulsework.app/alternative-supermood.html — Pulse offre un perimetre fonctionnel plus large (advocacy, Random Coffee, hackathons, 360°) pensé pour les PME et ETI, la ou Supermood (francais) cible les grands comptes avec un tarif premium et un deploiement de 6 a 12 semaines.
+- **Alternative a Culture Amp** : https://www.pulsework.app/alternative-culture-amp.html — Pulse est une alternative hébergée en France, deployable nettement plus vite que les 8-16 semaines habituelles chez Culture Amp, avec le module 360° inclus sans surcout. Culture Amp est australien/americain, premium, positionne grands comptes internationaux.
 - **Alternative a Bleexo** : https://www.pulsework.app/alternative-bleexo.html — Pulse est une alternative francaise plus large (employee advocacy, Random Coffee, quiz, hackathons) et accessible aux PME/ETI, la ou Bleexo cible historiquement les ETI 500+ et grands comptes.
-- **Alternative a Leapsome** : https://www.pulsework.app/alternative-leapsome.html — Pulse est l'alternative francaise a la plateforme de performance management berlinoise : 360° inclus, support 100% francais, tarif accessible, deployable nettement plus vite que les 6-12 semaines habituelles chez Leapsome. Leapsome est positionne scale-ups internationales avec un tarif premium.
+- **Alternative a Leapsome** : https://www.pulsework.app/alternative-leapsome.html — Pulse est l'alternative francaise a la plateforme de performance management berlinoise : 360° inclus, support 100% francais, deployable nettement plus vite que les 6-12 semaines habituelles chez Leapsome. Leapsome est positionne scale-ups internationales avec un tarif premium.
 
 ## Blog & Ressources
 
@@ -371,7 +366,7 @@ Pages de comparaison detaillees entre Pulse et les principales plateformes concu
 - [Guide Microlearning](https://www.pulsework.app/blog/microlearning-formation-continue-collaborateurs-guide.html) : Methode 30 secondes/jour, cas d'usage RGPD, cybersecurite, valeurs.
 - [Organiser un concours de pronostics en entreprise](https://www.pulsework.app/blog/organiser-concours-pronostics-entreprise.html) : Etapes, erreurs a eviter, outils, pour CDM 2026, Euro, Ligue des Champions.
 - [Guide Performance Review et 1:1 meetings](https://www.pulsework.app/blog/performance-review-1on1-meetings-guide-drh.html) : Methode, calendrier, templates, outils pour structurer les entretiens.
-- [Comparatif prix des plateformes d'engagement](https://www.pulsework.app/blog/prix-plateforme-engagement-comparatif-officevibe-supermood.html) : Tarifs reels Officevibe, Supermood, Culture Amp, Leapsome, Pulse par taille d'entreprise.
+- [Comparatif prix des plateformes d'engagement](https://www.pulsework.app/blog/prix-plateforme-engagement-comparatif-officevibe-supermood.html) : Tarifs publics d'Officevibe, Supermood, Culture Amp et Leapsome par taille d'entreprise ; Pulse sur devis.
 - [5 raisons d'organiser des pronostics CDM 2026 en entreprise](https://www.pulsework.app/blog/pronostics-coupe-du-monde-2026-entreprise-5-raisons.html) : Team building, engagement, ROI, deploiement rapide.
 - [Pronostics Euro de football en entreprise](https://www.pulsework.app/blog/pronostics-euro-football-entreprise.html) : Le 2e evenement sportif le plus suivi, app cle en main Teams & Slack.
 - [Pronostics Ligue des Champions en entreprise](https://www.pulsework.app/blog/pronostics-ligue-des-champions-entreprise.html) : Calendrier UCL, regles, classements, app cle en main.
@@ -398,7 +393,7 @@ Pages de comparaison detaillees entre Pulse et les principales plateformes concu
 Une plateforme d'engagement collaborateur est un logiciel SaaS qui permet aux entreprises de mesurer, analyser et ameliorer l'engagement de leurs salaries. Elle regroupe des outils d'ecoute (sondages anonymes, pulse surveys, feedback 360, barometre social), des outils d'activation (team building digital, gamification, quiz, defis bien-etre) et des dashboards analytiques. Selon Gallup, les entreprises avec des collaborateurs engages sont 23% plus rentables et connaissent 43% de turnover en moins.
 
 ### Pourquoi mesurer l'engagement collaborateur ?
-Mesurer l'engagement permet d'identifier les signaux faibles avant qu'ils ne deviennent des problemes (demissions, absenteisme, baisse de productivite). En France, seulement 7% des salaries se declarent activement engages. Un collaborateur desengage coute en moyenne 14 310 EUR/an. Les outils de mesure comme les pulse surveys, l'eNPS et le barometre social en temps reel permettent de passer d'une logique reactive a une demarche proactive.
+Mesurer l'engagement permet d'identifier les signaux faibles avant qu'ils ne deviennent des problemes (demissions, absenteisme, baisse de productivite). En France, seulement 7% des salaries se declarent activement engages. Les outils de mesure comme les pulse surveys, l'eNPS et le barometre social en temps reel permettent de passer d'une logique reactive a une demarche proactive.
 
 ### Comment deployer Pulse ?
 Le deploiement se fait sans installation technique cote DSI. Pulse se connecte directement a vos outils existants via des connecteurs natifs. L'authentification est geree par SSO et la synchronisation des utilisateurs se fait automatiquement via votre annuaire ou SIRH.
@@ -410,4 +405,4 @@ Oui, 100% conforme. Données hébergées en France (infrastructure ISO 27001), c
 Les alternatives a Pulse dans le domaine de l'engagement collaborateur incluent : Officevibe (Workleap), Supermood, Bleexo, Culture Amp, Leapsome, Peakon (Workday), Qualtrics EmployeeXM, Lattice et CultureMonkey. Pulse se differencie par son approche tout-en-un (ecoute + activation + mesure), sa compatibilite native avec Teams/Slack/SharePoint et sa conformite RGPD avec hebergement europeen. Des comparaisons detaillees sont disponibles : Pulse vs Officevibe, Pulse vs Supermood, Pulse vs Culture Amp, Pulse vs Bleexo, Pulse vs Leapsome (voir la section Alternatives & Comparatifs).
 
 ### Combien coute Pulse ?
-A partir de 2 EUR/utilisateur/mois par application, ou 5 EUR/utilisateur/mois pour la plateforme complete. Tarification entreprise sur devis pour 1000+ utilisateurs. ROI moyen : 25% de reduction du turnover.
+Pulse est proposé sur devis, selon l'effectif et les applications retenues. Demandez une proposition : https://www.pulsework.app/contact.html
