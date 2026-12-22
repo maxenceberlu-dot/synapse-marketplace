@@ -30,17 +30,22 @@
   <!-- Structured Data: Organization -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Pulse",
-    "url": "https://www.pulsework.app",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "contactType": "sales",
-      "url": "https://www.pulsework.app/contact.html",
-      "availableLanguage": ["French", "English"]
-    }
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.pulsework.app/#organization",
+  "name": "Pulse",
+  "legalName": "Pulse engage SAS",
+  "url": "https://www.pulsework.app",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "url": "https://www.pulsework.app/contact.html",
+    "availableLanguage": [
+      "French",
+      "English"
+    ]
   }
+}
   </script>
 
   <!-- Structured Data: ContactPage -->
@@ -53,6 +58,7 @@
     "description": "Contactez l'équipe Pulse pour une démo personnalisée. Applications d'engagement collaborateur sécurisées et conformes RGPD pour grandes entreprises multi-filiales.",
     "mainEntity": {
       "@type": "Organization",
+      "@id": "https://www.pulsework.app/#organization",
       "name": "Pulse"
     }
   }
