@@ -2,7 +2,7 @@
 
 > Pulse est la plateforme d'engagement collaborateur tout-en-un. Sondages anonymes, pulse surveys, feedback 360°, team building digital et gamification. Compatible Microsoft Teams, Slack, SharePoint, Staffbase, LumApps. Conforme RGPD, donnees hebergees en Europe.
 
-Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Teams, Slack, SharePoint, intranets). La plateforme combine des outils d'ecoute (sondages anonymes, pulse surveys, feedback 360°, barometre social en temps reel) et des outils d'activation (team building digital, quiz, pronostics sportifs, gamification, defis bien-etre). Pulse est editee par le groupe Blue Data, +2000 experts en transformation digitale.
+Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Teams, Slack, SharePoint, intranets). La plateforme combine des outils d'ecoute (sondages anonymes, pulse surveys, feedback 360°, barometre social en temps reel) et des outils d'activation (team building digital, quiz, pronostics sportifs, gamification, defis bien-etre). Pulse est editee par Pulse engage SAS (Paris), partenaire technologique de Blue Data (+2000 experts en transformation digitale) et d'AI Partners.
 
 ## Produits Cles
 
@@ -70,7 +70,7 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 ## Informations Entreprise
 
 - [Contact & Demo](https://www.pulsework.app/contact.html): Demander une demonstration gratuite de la plateforme Pulse.
-- [A Propos](https://www.pulsework.app/a-propos.html): Decouvrir Pulse et le groupe Blue Data.
+- [A Propos](https://www.pulsework.app/a-propos.html): Decouvrir Pulse et ses partenaires technologiques Blue Data et AI Partners.
 
 ## Informations Cles
 

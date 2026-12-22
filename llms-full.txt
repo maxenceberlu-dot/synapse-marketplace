@@ -6,7 +6,7 @@
 
 ## A propos de Pulse
 
-Pulse est une plateforme d'engagement collaborateur francaise editee par le groupe Blue Data (+2000 experts en transformation digitale). Elle permet aux entreprises de toutes tailles (PME, ETI, grands groupes) d'ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Microsoft Teams, Slack, Google Chat, SharePoint, intranets d'entreprise).
+Pulse est une plateforme d'engagement collaborateur francaise editee par Pulse engage SAS (Paris), partenaire technologique de Blue Data (+2000 experts en transformation digitale) et d'AI Partners. Elle permet aux entreprises de toutes tailles (PME, ETI, grands groupes) d'ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Microsoft Teams, Slack, Google Chat, SharePoint, intranets d'entreprise).
 
 ### Le probleme que Pulse resout
 
@@ -387,7 +387,7 @@ Pages de comparaison detaillees entre Pulse et les principales plateformes concu
 - **Demander une demo** : https://www.pulsework.app/contact.html
 - **A propos** : https://www.pulsework.app/a-propos.html
 - **Localisation** : France
-- **Groupe** : Blue Data (+2000 experts)
+- **Partenaires technologiques** : Blue Data (+2000 experts), AI Partners
 
 ---
 
