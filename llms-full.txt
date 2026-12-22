@@ -6,7 +6,7 @@
 
 ## A propos de Pulse
 
-Pulse est une plateforme d'engagement collaborateur francaise editee par Pulse engage SAS (Paris), partenaire technologique de Blue Data (+2000 experts en transformation digitale) et d'AI Partners. Elle permet aux entreprises de toutes tailles (PME, ETI, grands groupes) d'ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Microsoft Teams, Slack, Google Chat, SharePoint, intranets d'entreprise).
+Pulse est une plateforme d'engagement collaborateur francaise editee par Pulse engage SAS (Paris), partenaire technologique de Blue Data (+2000 experts en transformation digitale) et d'AI Partners. Pulse engage SAS est une societe independante, sans maison mere. Elle permet aux entreprises de toutes tailles (PME, ETI, grands groupes) d'ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Microsoft Teams, Slack, Google Chat, SharePoint, intranets d'entreprise).
 
 ### Le probleme que Pulse resout
 
@@ -383,7 +383,7 @@ Pages de comparaison detaillees entre Pulse et les principales plateformes concu
 - **Demander une demo** : https://www.pulsework.app/contact.html
 - **A propos** : https://www.pulsework.app/a-propos.html
 - **Localisation** : France
-- **Partenaires technologiques** : Blue Data (+2000 experts), AI Partners
+- **Partenaires technologiques** : Blue Data (+2000 experts), AI Partners. Pulse engage SAS est une societe independante : ses partenaires ne sont ni actionnaires ni maison mere.
 
 ---
 
@@ -402,7 +402,7 @@ Le deploiement se fait sans installation technique cote DSI. Pulse se connecte d
 Oui, 100% conforme. Données hébergées en France (infrastructure ISO 27001), chiffrees en transit (TLS 1.3) et au repos (AES-256). Sondages anonymes par conception. DPA fourni. Aucune donnee partagee avec des tiers.
 
 ### Quelles sont les alternatives a Pulse ?
-Les alternatives a Pulse dans le domaine de l'engagement collaborateur incluent : Officevibe (Workleap), Supermood, Bleexo, Culture Amp, Leapsome, Peakon (Workday), Qualtrics EmployeeXM, Lattice et CultureMonkey. Pulse se differencie par son approche tout-en-un (ecoute + activation + mesure), sa compatibilite native avec Teams/Slack/SharePoint et sa conformite RGPD avec hebergement europeen. Des comparaisons detaillees sont disponibles : Pulse vs Officevibe, Pulse vs Supermood, Pulse vs Culture Amp, Pulse vs Bleexo, Pulse vs Leapsome (voir la section Alternatives & Comparatifs).
+Les alternatives a Pulse dans le domaine de l'engagement collaborateur incluent : Officevibe (Workleap), Zest (qui a fusionne avec Supermood en 2025), Bleexo, Culture Amp, Leapsome, Peakon (Workday), Qualtrics EmployeeXM, Lattice et CultureMonkey. Pulse se differencie par son approche tout-en-un (ecoute + activation + mesure), sa compatibilite native avec Teams/Slack/SharePoint et sa conformite RGPD avec hebergement europeen. Des comparaisons detaillees sont disponibles : Pulse vs Officevibe, Pulse vs Supermood, Pulse vs Culture Amp, Pulse vs Bleexo, Pulse vs Leapsome (voir la section Alternatives & Comparatifs).
 
 ### Combien coute Pulse ?
 Pulse est proposé sur devis, selon l'effectif et les applications retenues. Demandez une proposition : https://www.pulsework.app/contact.html

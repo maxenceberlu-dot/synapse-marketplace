@@ -43,7 +43,7 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 ## Alternatives & Comparatifs
 
 - [Alternative à Officevibe](https://www.pulsework.app/alternative-officevibe.html): Pulse vs Officevibe (Workleap). Alternative française tout-en-un : pulse surveys, 360°, reconnaissance, employee advocacy. Hébergement en France, RGPD, tarif sur devis.
-- [Alternative à Supermood](https://www.pulsework.app/alternative-supermood.html): Pulse vs Supermood. Périmètre fonctionnel plus large, pensé pour les PME et ETI comme pour les grands comptes.
+- [Alternative à Supermood](https://www.pulsework.app/alternative-supermood.html): Pulse vs Supermood (fusionne avec Zest en 2025). Périmètre fonctionnel plus large, pensé pour les PME et ETI comme pour les grands comptes.
 - [Alternative à Culture Amp](https://www.pulsework.app/alternative-culture-amp.html): Pulse vs Culture Amp. Alternative française hébergée en France, déploiement nettement plus rapide que les 8-16 semaines habituelles chez Culture Amp, 360° inclus sans surcoût.
 - [Alternative à Bleexo](https://www.pulsework.app/alternative-bleexo.html): Pulse vs Bleexo. Alternative française plus large (advocacy, Random Coffee, hackathons) et accessible aux PME/ETI.
 - [Alternative à Leapsome](https://www.pulsework.app/alternative-leapsome.html): Pulse vs Leapsome. Alternative française à la plateforme performance management de Berlin : 360° inclus, support en français.
@@ -73,7 +73,7 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 ## Informations Entreprise
 
 - [Contact & Demo](https://www.pulsework.app/contact.html): Demander une demonstration gratuite de la plateforme Pulse.
-- [A Propos](https://www.pulsework.app/a-propos.html): Decouvrir Pulse et ses partenaires technologiques Blue Data et AI Partners.
+- [A Propos](https://www.pulsework.app/a-propos.html): Decouvrir Pulse et ses partenaires technologiques Blue Data et AI Partners (partenaires, pas actionnaires : Pulse engage SAS est une societe independante).
 
 ## Informations Cles
 
