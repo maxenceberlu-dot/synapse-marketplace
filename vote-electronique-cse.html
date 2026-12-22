@@ -49,7 +49,7 @@
     "Référendums d'entreprise et consultations des salariés",
     "Fichier des électeurs et urne séparés, bulletin chiffré",
     "Clés de dépouillement remises aux membres du bureau de vote",
-    "Identifiants transmis par e-mail et SMS",
+    "Identifiants transmis par e-mail, et par SMS selon le dispositif retenu",
     "Contrôle de la représentation équilibrée femmes-hommes des listes",
     "Calcul automatique des sièges, du quorum et de la représentativité",
     "Procès-verbaux Cerfa générés à la clôture",
@@ -143,7 +143,7 @@
       "name": "Comment éviter qu'un salarié vote deux fois ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Chaque électeur reçoit des identifiants personnels, transmis par deux canaux distincts (e-mail et SMS). Dès que son vote est enregistré, il est émargé automatiquement et ne peut plus voter pour ce scrutin. Il reçoit un accusé de réception."
+        "text": "Chaque électeur reçoit des identifiants personnels, transmis par e-mail, et par SMS selon le dispositif retenu. Dès que son vote est enregistré, il est émargé automatiquement et ne peut plus voter pour ce scrutin. Il reçoit un accusé de réception."
       }
     },
     {
@@ -151,7 +151,7 @@
       "name": "Les salariés sans e-mail professionnel ou sans ordinateur peuvent-ils voter ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Leurs identifiants peuvent leur être envoyés par SMS et ils votent depuis leur smartphone, sans application à installer. Pour ceux qui n'ont ni ordinateur ni smartphone, l'entreprise peut mettre un ordinateur à disposition : le vote reste 100 % en ligne, sur la plateforme."
+        "text": "Oui. Selon le dispositif retenu, leurs identifiants peuvent leur être envoyés par SMS, et ils votent depuis leur smartphone, sans application à installer. Pour ceux qui n'ont ni ordinateur ni smartphone, l'entreprise peut mettre un ordinateur à disposition : le vote reste 100 % en ligne, sur la plateforme."
       }
     },
     {
@@ -183,7 +183,7 @@
       "name": "Où sont hébergées les données et combien de temps sont-elles conservées ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La base de données est hébergée à Paris (région AWS eu-west-3) chez Supabase, hébergeur certifié SOC 2 Type II, et les données sont chiffrées. Après le scrutin, les fichiers sont conservés sous scellés jusqu'à l'expiration des délais de recours ou, en cas de contentieux, jusqu'à la décision définitive, puis détruits. Un accord de traitement des données (DPA) conforme au RGPD est signé avec chaque client."
+        "text": "La base de données est hébergée à Paris (région AWS eu-west-3) chez Supabase, hébergeur certifié SOC 2 Type II, et les données sont chiffrées. Supabase Inc., établie aux États-Unis, intervient comme sous-traitant dans le cadre des clauses contractuelles types. Après le scrutin, les fichiers sont conservés sous scellés jusqu'à l'expiration des délais de recours ou, en cas de contentieux, jusqu'à la décision définitive, puis détruits. Un accord de traitement des données (DPA) conforme au RGPD est signé avec chaque client."
       }
     },
     {
@@ -703,7 +703,7 @@
       <div class="law-row"><div class="law-req">Un accord autorisant le vote électronique</div><div class="law-do"><svg><use href="#ck"/></svg>Modèle de clauses prêt à intégrer à votre accord d'entreprise et à votre protocole d'accord préélectoral.</div></div>
       <div class="law-row"><div class="law-req">Une expertise indépendante du système</div><div class="law-do"><svg><use href="#ck"/></svg>Incluse : un expert indépendant audite le système et son déploiement pour votre scrutin, avant l'ouverture du vote.</div></div>
       <div class="law-row"><div class="law-req">Le secret absolu du vote</div><div class="law-do"><svg><use href="#ck"/></svg>Fichier des électeurs et urne séparés, bulletin chiffré dès l'appareil du salarié : personne, pas même Pulse, ne peut relier un vote à un électeur.</div></div>
-      <div class="law-row"><div class="law-req">Une authentification fiable</div><div class="law-do"><svg><use href="#ck"/></svg>Identifiants personnels transmis par deux canaux distincts (e-mail et SMS) : un salarié, un seul vote.</div></div>
+      <div class="law-row"><div class="law-req">Une authentification fiable</div><div class="law-do"><svg><use href="#ck"/></svg>Identifiants personnels transmis par e-mail, et par SMS selon le dispositif retenu : un salarié, un seul vote.</div></div>
       <div class="law-row"><div class="law-req">Le contrôle du bureau de vote</div><div class="law-do"><svg><use href="#ck"/></svg>Urne électronique scellée à l'ouverture et à la clôture, émargement consultable en temps réel, dépouillement avec les seules clés remises aux membres du bureau.</div></div>
       <div class="law-row"><div class="law-req">Une assistance et la formation des acteurs</div><div class="law-do"><svg><use href="#ck"/></svg>Assistance en français pendant tout le scrutin, formation du bureau de vote et des délégués de liste incluse.</div></div>
       <div class="law-row"><div class="law-req">La conservation des preuves</div><div class="law-do"><svg><use href="#ck"/></svg>Données archivées sous scellés jusqu'à l'expiration des délais de recours.</div></div>
@@ -713,12 +713,12 @@
   <!-- ============ SÉCURITÉ ET HÉBERGEMENT ============ -->
   <section class="section" id="securite">
     <h2>Un vote sécurisé, hébergé en France</h2>
-    <p>Le secret et la sincérité du scrutin reposent aussi sur l'infrastructure. Pulse s'appuie sur des prestataires audités et garde vos données en France.</p>
+    <p>Le secret et la sincérité du scrutin reposent aussi sur l'infrastructure. Pulse s'appuie sur des prestataires audités et stocke les données du scrutin en France.</p>
     <div class="use-grid">
       <div class="use-card">
         <div class="use-ic"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
         <h3>Base de données à Paris</h3>
-        <p>Les données du scrutin sont stockées à Paris, dans la région AWS eu-west-3 de notre hébergeur Supabase, et chiffrées.</p>
+        <p>Les données du scrutin sont stockées à Paris, dans la région AWS eu-west-3 de notre hébergeur Supabase, et chiffrées. Supabase Inc., établie aux États-Unis, intervient comme sous-traitant dans le cadre des clauses contractuelles types.</p>
       </div>
       <div class="use-card">
         <div class="use-ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
@@ -746,7 +746,7 @@
       <div class="step"><div class="step-n">1</div><div><h3>Cadrage</h3><p><a href="/outils/retroplanning-elections-cse.html">Rétroplanning avec les délais légaux</a>, <a href="/modeles/accord-vote-electronique-cse.html">modèle de clauses pour votre accord</a> et votre protocole préélectoral.</p></div></div>
       <div class="step"><div class="step-n">2</div><div><h3>Paramétrage</h3><p>Collèges et sièges, listes électorales importées depuis votre SIRH, listes de candidats contrôlées.</p></div></div>
       <div class="step"><div class="step-n">3</div><div><h3>Expertise et formation</h3><p>Audit par un expert indépendant, formation du bureau de vote, remise des clés, scellement de l'urne.</p></div></div>
-      <div class="step"><div class="step-n">4</div><div><h3>Vote</h3><p>Identifiants par e-mail et SMS, vote sur mobile ou ordinateur, participation en direct et relances.</p></div></div>
+      <div class="step"><div class="step-n">4</div><div><h3>Vote</h3><p>Identifiants par e-mail (et par SMS selon le dispositif retenu), vote sur mobile ou ordinateur, participation en direct et relances.</p></div></div>
       <div class="step"><div class="step-n">5</div><div><h3>Résultats</h3><p>Dépouillement par le bureau, <a href="/outils/simulateur-repartition-sieges-cse.html">sièges</a> et représentativité calculés, PV Cerfa, archivage sous scellés.</p></div></div>
     </div>
   </section>
@@ -797,7 +797,7 @@
         <h3>Pour vos salariés</h3>
         <ul>
           <li><strong>Vote en 2 minutes</strong> sur smartphone ou ordinateur, sans application à installer</li>
-          <li><strong>Identifiants reçus par e-mail et SMS</strong>, y compris pour les équipes sans adresse professionnelle</li>
+          <li><strong>Identifiants reçus par e-mail</strong>, et par SMS selon le dispositif retenu, y compris pour les équipes sans adresse professionnelle</li>
           <li><strong>Interface en 5 langues</strong> (français, anglais, espagnol, allemand, italien), accessible 24 h/24 pendant toute la durée du scrutin</li>
           <li><strong>Accusé de réception</strong> après chaque vote</li>
           <li><strong>Assistance en français</strong> joignable pendant tout le scrutin</li>
@@ -912,12 +912,12 @@
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Quel délai prévoir pour organiser les élections du CSE ?</div><div class="faq-answer"><p>Le premier tour doit se tenir au plus tard le 90e jour suivant l'information du personnel sur l'organisation des élections (article L2314-4 du Code du travail). Avec le vote électronique, il faut aussi que l'accord qui le met en place soit signé avant le protocole préélectoral, et que le système ait été expertisé avant le scrutin. Lancez donc le projet plusieurs mois avant la fin des mandats en cours : Pulse établit avec vous le rétroplanning complet.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">L'expertise indépendante est-elle obligatoire à chaque élection ?</div><div class="faq-answer"><p>Le système de vote doit être soumis à une expertise indépendante avant sa mise en place et après toute modification substantielle (article R2314-9 du Code du travail). Cette expertise doit porter sur le déploiement concret du système pour le scrutin organisé dans l'entreprise, et pas seulement sur le logiciel (Cass. soc., 7 octobre 2026, n° 24-60.207). En l'absence de modification substantielle, la Cour de cassation n'impose pas de refaire l'expertise à chaque scrutin (Cass. soc., 26 mars 2025, n° 24-12.607, décision rendue pour une autre instance élue), mais la CNIL recommande une expertise à chaque élection pour les scrutins les plus sensibles. Avec Pulse, l'expertise indépendante de votre scrutin est incluse dans le devis.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment le secret du vote est-il garanti ?</div><div class="faq-answer"><p>Le fichier des électeurs (qui a voté) et l'urne (ce qui a été voté) sont deux bases séparées. Le bulletin est chiffré dès l'appareil du salarié et ne peut être déchiffré qu'avec les clés remises aux membres du bureau de vote, au moment du dépouillement. Personne, pas même Pulse, ne peut relier un vote à un électeur.</p></div></div>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment éviter qu'un salarié vote deux fois ?</div><div class="faq-answer"><p>Chaque électeur reçoit des identifiants personnels, transmis par deux canaux distincts (e-mail et SMS). Dès que son vote est enregistré, il est émargé automatiquement et ne peut plus voter pour ce scrutin. Il reçoit un accusé de réception.</p></div></div>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Les salariés sans e-mail professionnel ou sans ordinateur peuvent-ils voter ?</div><div class="faq-answer"><p>Oui. Leurs identifiants peuvent leur être envoyés par SMS et ils votent depuis leur smartphone, sans application à installer. Pour ceux qui n'ont ni ordinateur ni smartphone, l'entreprise peut mettre un ordinateur à disposition : le vote reste 100 % en ligne, sur la plateforme.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment éviter qu'un salarié vote deux fois ?</div><div class="faq-answer"><p>Chaque électeur reçoit des identifiants personnels, transmis par e-mail, et par SMS selon le dispositif retenu. Dès que son vote est enregistré, il est émargé automatiquement et ne peut plus voter pour ce scrutin. Il reçoit un accusé de réception.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Les salariés sans e-mail professionnel ou sans ordinateur peuvent-ils voter ?</div><div class="faq-answer"><p>Oui. Selon le dispositif retenu, leurs identifiants peuvent leur être envoyés par SMS, et ils votent depuis leur smartphone, sans application à installer. Pour ceux qui n'ont ni ordinateur ni smartphone, l'entreprise peut mettre un ordinateur à disposition : le vote reste 100 % en ligne, sur la plateforme.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Que se passe-t-il si le quorum n'est pas atteint au premier tour ?</div><div class="faq-answer"><p>Si le nombre de votants est inférieur à la moitié des électeurs inscrits, un second tour est organisé dans un délai de quinze jours, ouvert à des listes autres que celles des organisations syndicales (article L2314-29 du Code du travail). Pulse paramètre les deux tours dès le départ : le second tour s'enchaîne sans nouvelle mise en place.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment les résultats sont-ils calculés ?</div><div class="faq-answer"><p>À la clôture, le bureau de vote déclenche le dépouillement avec ses clés. Pulse calcule automatiquement le quotient électoral, la répartition des sièges à la plus forte moyenne en tenant compte des ratures, et l'audience de chaque organisation syndicale pour la représentativité. Les <a href="/blog/pv-election-cse-second-tour-quorum.html">procès-verbaux Cerfa</a> sont générés, prêts à être transmis.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Pulse Vote sert-il aussi en dehors des élections ?</div><div class="faq-answer"><p>Oui. Lorsque le CSE vote à bulletin secret en séance, par exemple pour un avis que le Code du travail impose de rendre au scrutin secret ou pour une désignation, les élus votent depuis leur mobile, y compris en visioconférence. L'entreprise peut aussi organiser des référendums, par exemple pour valider un accord, et le CSE consulter les salariés sur les activités sociales et culturelles.</p></div></div>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Où sont hébergées les données et combien de temps sont-elles conservées ?</div><div class="faq-answer"><p>La base de données est hébergée à Paris (région AWS eu-west-3) chez Supabase, hébergeur certifié SOC 2 Type II, et les données sont chiffrées. Après le scrutin, les fichiers sont conservés sous scellés jusqu'à l'expiration des délais de recours ou, en cas de contentieux, jusqu'à la décision définitive, puis détruits. Un accord de traitement des données (DPA) conforme au RGPD est signé avec chaque client.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Où sont hébergées les données et combien de temps sont-elles conservées ?</div><div class="faq-answer"><p>La base de données est hébergée à Paris (région AWS eu-west-3) chez Supabase, hébergeur certifié SOC 2 Type II, et les données sont chiffrées. Supabase Inc., établie aux États-Unis, intervient comme sous-traitant dans le cadre des clauses contractuelles types. Après le scrutin, les fichiers sont conservés sous scellés jusqu'à l'expiration des délais de recours ou, en cas de contentieux, jusqu'à la décision définitive, puis détruits. Un accord de traitement des données (DPA) conforme au RGPD est signé avec chaque client.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Combien coûte Pulse Vote ?</div><div class="faq-answer"><p>Pulse Vote est proposé sur devis. Le tarif dépend de votre effectif, du nombre de collèges, de tours et de scrutins. Le devis comprend toujours l'expertise indépendante, le paramétrage, l'assistance pendant le scrutin, la formation du bureau de vote et les procès-verbaux. Demandez une démo : nous vous adressons une proposition chiffrée adaptée à vos élections. Pour situer les prix du marché, lisez notre <a href="/blog/prix-vote-electronique-cse.html">guide des tarifs du vote électronique</a>.</p></div></div>
   </section>
 
