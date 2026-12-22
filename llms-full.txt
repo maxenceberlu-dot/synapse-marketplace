@@ -41,7 +41,7 @@ Application de sondage collaborateurs anonyme pour entreprises. Permet de creer 
 
 **Fonctionnalites** :
 - Pulse surveys automatises (hebdomadaires, mensuels, trimestriels)
-- Sondages 100% anonymes avec seuils d'anonymat configurables
+- Sondages anonymes par defaut (identite jamais enregistree avec les reponses ; mode confidentiel possible sur demande du client), seuils d'anonymat configurables
 - Bibliotheque de +150 questions validees scientifiquement
 - Analyse IA des verbatims (NLP) avec detection de themes et sentiments
 - Dashboards temps reel avec filtres (departement, anciennete, site)
@@ -323,7 +323,7 @@ Pulse s'integre nativement a plus de 20 plateformes :
 - **RGPD** : 100% conforme, DPA (Data Processing Agreement) fourni
 - **Hébergement** : France, à Paris (infrastructure certifiée ISO 27001)
 - **Chiffrement** : TLS 1.3 en transit, AES-256 au repos
-- **Anonymat** : Sondages anonymes par conception, seuil d'anonymat défini avec le client (en général 5 répondants)
+- **Anonymat** : Sondages anonymes par defaut (l'identite du repondant n'est pas enregistree avec ses reponses), seuil d'anonymat défini avec le client (en général 5 répondants). Mode confidentiel (identite conservee) possible sur demande du client, annonce aux collaborateurs. Duree de conservation fixee avec chaque client
 - **SSO** : Okta, Microsoft Entra ID, SAML 2.0, OIDC
 - **Audit** : Logs d'audit complets, gestion des roles (admin, manager, viewer)
 - **Donnees** : Aucune donnee personnelle partagee avec des tiers

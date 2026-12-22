@@ -99,7 +99,15 @@
         "name": "Comment garantir l'anonymat des sondages collaborateurs ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Pulse protège l'anonymat à plusieurs niveaux. Les réponses sont chiffrées et ne sont jamais accessibles individuellement, même par les administrateurs. Un seuil minimum de répondants par segment, défini avec vous et en général fixé à 5, empêche toute identification indirecte : en dessous, aucun résultat ne s'affiche. Les données personnelles ne sont jamais stockées avec les réponses. Cette garantie est essentielle pour obtenir des réponses sinceres et un taux de participation élevé."
+          "text": "Pulse protège l'anonymat à plusieurs niveaux. En mode anonyme, le mode par défaut, les réponses sont chiffrées, ne sont jamais accessibles individuellement, même par les administrateurs, et aucune donnée personnelle n'est stockée avec elles. Un seuil minimum de répondants par segment, défini avec vous et en général fixé à 5, empêche toute identification indirecte : en dessous, aucun résultat ne s'affiche. Cette garantie est essentielle pour obtenir des réponses sincères et un taux de participation élevé."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Les sondages Pulse sont-ils anonymes ou seulement confidentiels ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Par défaut, les sondages Pulse sont anonymes : l'identité du collaborateur n'est pas enregistrée avec ses réponses, et aucun résultat ne s'affiche sous le seuil de répondants défini avec l'entreprise (en général 5). Si l'entreprise en a besoin, par exemple pour relancer nominativement ou suivre un parcours d'intégration, un mode confidentiel peut être paramétré : l'identité est alors conservée. Ce mode est choisi avec l'entreprise avant le lancement et doit être annoncé aux collaborateurs."
         }
       },
       {
@@ -131,7 +139,7 @@
         "name": "La plateforme est-elle conforme au RGPD ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Oui, Pulse est 100% conforme au RGPD. Les données sont hébergées en France, chiffrées en transit (TLS 1.3) et au repos (AES-256). Un DPA est inclus dans le contrat. Les collaborateurs peuvent exercer leur droit d'accès et d'effacement à tout moment. Aucune donnée personnelle identifiable n'est associée aux réponses de sondage."
+          "text": "Oui, Pulse est 100% conforme au RGPD. Les données sont hébergées en France, chiffrées en transit (TLS 1.3) et au repos (AES-256). Un DPA est inclus dans le contrat. Les collaborateurs peuvent exercer leur droit d'accès et d'effacement à tout moment. En mode anonyme (par défaut), aucune donnée personnelle identifiable n'est associée aux réponses de sondage."
         }
       },
       {
@@ -357,6 +365,7 @@
     .compare-table th, .compare-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(127,127,160,0.25); }
     .compare-table thead th { font-weight: 600; }
     .compare-table tbody th { font-weight: 600; white-space: nowrap; }
+    .compare-table.qa tbody th { white-space: normal; width: 38%; }
     @media (max-width: 600px) { .compare-table { font-size: 0.85rem; } .compare-table th, .compare-table td { padding: 8px 6px; } .compare-table tbody th { white-space: normal; } }
   </style>
   <link rel="stylesheet" href="/assets/css/nav-shared.css?v=3">
@@ -677,7 +686,7 @@
         <div class="diff-icon">&#x1F512;</div>
         <div>
           <h3>Anonymat garanti par design</h3>
-          <p>Réponses chiffrées. Seuil minimum de répondants par segment, défini avec vous (en général 5). Aucune donnée personnelle associée aux réponses. La confiance de vos collaborateurs est notre priorité.</p>
+          <p>Réponses chiffrées. Seuil minimum de répondants par segment, défini avec vous (en général 5). Par défaut, aucune donnée personnelle associée aux réponses. La confiance de vos collaborateurs est notre priorité.</p>
         </div>
       </div>
       <div class="diff-card">
@@ -793,6 +802,25 @@
     </div>
   </section>
 
+  <!-- ANONYMAT ET DONNÉES -->
+  <section class="section" id="anonymat">
+    <h2>Anonymat et données : ce que Pulse garantit</h2>
+    <p>Les cinq questions à poser à tout éditeur de sondage collaborateurs, et les réponses de Pulse.</p>
+    <div style="overflow-x:auto;max-width:860px;margin:24px auto 0;text-align:left;">
+      <table class="compare-table qa">
+        <caption>Anonymat et protection des données chez Pulse</caption>
+        <thead><tr><th scope="col">Question</th><th scope="col">Réponse de Pulse</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">L'identité du répondant est-elle enregistrée ?</th><td>Non, par défaut : l'identité n'est pas enregistrée avec les réponses (anonymat réel). Sur demande, un mode confidentiel, où l'identité est conservée, peut être paramétré. Il est choisi avec l'entreprise avant le lancement et doit être annoncé aux collaborateurs.</td></tr>
+          <tr><th scope="row">Un manager peut-il voir les résultats d'une petite équipe ?</th><td>Non : aucun résultat ne s'affiche sous le seuil de répondants défini avec l'entreprise (en général 5).</td></tr>
+          <tr><th scope="row">Où sont hébergées les données ?</th><td>À Paris, chez un hébergeur certifié SOC 2 Type II.</td></tr>
+          <tr><th scope="row">Quel contrat encadre les données ?</th><td>Un accord de traitement des données (DPA) conforme au RGPD, signé avec chaque client.</td></tr>
+          <tr><th scope="row">Combien de temps les réponses sont-elles conservées ?</th><td>La durée de conservation est fixée avec chaque client.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   <!-- RESSOURCES GRATUITES -->
   <section class="section" id="ressources">
     <h2>Ressources gratuites pour réussir vos sondages</h2>
@@ -824,11 +852,12 @@
     <h2>Questions fréquentes sur le sondage collaborateurs</h2>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Qu'est-ce qu'un sondage collaborateurs en entreprise ?</div><div class="faq-answer"><p>Un sondage collaborateurs est un outil RH qui permet de recueillir le ressenti, les attentes et le niveau d'engagement des salariés de manière structurée et anonyme. Il peut prendre la forme d'enquêtes ponctuelles (baromètre social annuel), de pulse surveys réguliers (hebdomadaires ou mensuels), ou de feedback 360° continu. L'objectif est de donner aux équipes RH et aux managers des données fiables pour piloter l'engagement, améliorer la QVCT et prévenir les risques psychosociaux.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Quelle est la différence entre un baromètre social et un pulse survey ?</div><div class="faq-answer"><p>Le baromètre social est une enquête complète de 30 à 60 questions réalisée 1 à 2 fois par an, couvrant l'ensemble des dimensions de l'engagement. Le pulse survey est un micro-sondage de 5 à 10 questions envoyé à fréquence régulière pour suivre l'évolution du climat social en temps réel. Les deux sont complémentaires : le baromètre donne la vision d'ensemble, le pulse survey détecte les signaux faibles au quotidien.</p></div></div>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment garantir l'anonymat des sondages collaborateurs ?</div><div class="faq-answer"><p>Pulse protège l'anonymat à plusieurs niveaux. Les réponses sont chiffrées et ne sont jamais accessibles individuellement, même par les administrateurs. Un seuil minimum de répondants par segment, défini avec vous et en général fixé à 5, empêche toute identification indirecte : en dessous, aucun résultat ne s'affiche. Les données personnelles ne sont jamais stockées avec les réponses. Cette garantie est essentielle pour obtenir des réponses sinceres et un taux de participation élevé.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment garantir l'anonymat des sondages collaborateurs ?</div><div class="faq-answer"><p>Pulse protège l'anonymat à plusieurs niveaux. En mode anonyme, le mode par défaut, les réponses sont chiffrées, ne sont jamais accessibles individuellement, même par les administrateurs, et aucune donnée personnelle n'est stockée avec elles. Un seuil minimum de répondants par segment, défini avec vous et en général fixé à 5, empêche toute identification indirecte : en dessous, aucun résultat ne s'affiche. Cette garantie est essentielle pour obtenir des réponses sincères et un taux de participation élevé.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Les sondages Pulse sont-ils anonymes ou seulement confidentiels ?</div><div class="faq-answer"><p>Par défaut, les sondages Pulse sont anonymes : l'identité du collaborateur n'est pas enregistrée avec ses réponses, et aucun résultat ne s'affiche sous le seuil de répondants défini avec l'entreprise (en général 5). Si l'entreprise en a besoin, par exemple pour relancer nominativement ou suivre un parcours d'intégration, un mode confidentiel peut être paramétré : l'identité est alors conservée. Ce mode est choisi avec l'entreprise avant le lancement et doit être annoncé aux collaborateurs.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment les sondages collaborateurs améliorent-ils l'engagement ?</div><div class="faq-answer"><p>Les sondages collaborateurs améliorent l'engagement de trois façons : ils montrent aux salariés que leur avis compte (sentiment d'appartenance), ils permettent aux managers d'identifier rapidement les irritants et d'agir dessus, et ils créent un cycle vertueux d'amélioration continue.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Quels types de questions poser dans un sondage collaborateurs ?</div><div class="faq-answer"><p>Pulse propose une bibliothèque de questions scientifiquement validées couvrant : satisfaction globale, qualité du management, conditions de travail, équilibre vie pro/perso, perspectives d'évolution, sentiment d'appartenance, reconnaissance, charge de travail. Vous pouvez aussi créer vos propres questions personnalisées. Chaque question est associée à des benchmarks sectoriels pour contextualiser vos résultats.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment Pulse s'intègre-t-il à Microsoft Teams et Slack ?</div><div class="faq-answer"><p>Les sondages sont envoyés directement dans Microsoft Teams ou Slack sous forme de messages interactifs. Les collaborateurs répondent en un clic sans quitter leur outil de communication habituel. Les résultats et alertes sont accessibles via un dashboard web sécurisé ou dans un canal dédié. Cette intégration native explique les 85 % de participation moyenne constatés chez nos clients.</p></div></div>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">La plateforme est-elle conforme au RGPD ?</div><div class="faq-answer"><p>Oui, Pulse est 100% conforme au RGPD. Les données sont hébergées en France, chiffrées en transit (TLS 1.3) et au repos (AES-256). Un DPA est inclus dans le contrat. Les collaborateurs peuvent exercer leur droit d'accès et d'effacement à tout moment. Aucune donnée personnelle identifiable n'est associée aux réponses de sondage.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">La plateforme est-elle conforme au RGPD ?</div><div class="faq-answer"><p>Oui, Pulse est 100% conforme au RGPD. Les données sont hébergées en France, chiffrées en transit (TLS 1.3) et au repos (AES-256). Un DPA est inclus dans le contrat. Les collaborateurs peuvent exercer leur droit d'accès et d'effacement à tout moment. En mode anonyme (par défaut), aucune donnée personnelle identifiable n'est associée aux réponses de sondage.</p></div></div>
  <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Combien de temps pour déployer la plateforme de sondage collaborateurs ?</div><div class="faq-answer"><p>Aucune installation DSI requise. La plateforme se connecte à votre annuaire d'entreprise (Active Directory, Azure AD, SIRH) pour importer automatiquement les collaborateurs et la structure organisationnelle. Un Customer Success Manager dédié vous accompagne pendant toute la phase de déploiement.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Les enquêtes pulse conviennent-elles aux grandes entreprises ?</div><div class="faq-answer"><p>Oui. Les enquêtes pulse sont particulièrement adaptées aux grandes entreprises : la diffusion via Teams ou Slack passe à l'échelle sans effort, et la segmentation par site, équipe ou département permet de piloter l'engagement finement, là où se jouent les vrais enjeux. L'anonymat est garanti à chaque niveau grâce à un seuil minimum de répondants qui empêche toute identification indirecte. Les données restent hébergées en France et conformes au RGPD, un prérequis pour les organisations qui interrogent des milliers de collaborateurs.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">À quelle fréquence réaliser une enquête pulse ?</div><div class="faq-answer"><p>La fréquence idéale d'une enquête pulse dépend de votre objectif. Un rythme hebdomadaire ou bimensuel convient pour suivre un plan d'action ou une période de changement ; un rythme mensuel est le standard pour prendre le pouls des équipes en continu. L'essentiel est la régularité : c'est la répétition qui révèle les tendances et les signaux faibles, là où un sondage annuel isolé ne montre qu'une photo. Gardez chaque enquête pulse courte (5 à 10 questions) pour maintenir un taux de réponse élevé dans la durée.</p></div></div>
