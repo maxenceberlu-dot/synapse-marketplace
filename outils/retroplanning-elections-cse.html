@@ -318,6 +318,8 @@
     /* Plaquette et démo */
     .devis-list { list-style: none; padding: 0; margin: 22px 0 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; }
     @media (max-width: 700px) { .devis-list { grid-template-columns: 1fr; } }
+    a.tool-card { display: block; text-decoration: none; color: inherit; transition: border-color .2s ease, transform .2s ease; }
+    a.tool-card:hover { border-color: var(--accent-2); transform: translateY(-2px); }
     .lead-box { display: grid; grid-template-columns: 230px 1fr; gap: 40px; align-items: center; background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 22px; padding: 34px; }
     .lead-box img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--glass-border); box-shadow: 0 16px 40px rgba(20,18,43,.12); }
     .section .lead-box h2, .section .demo-box h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); margin-bottom: 10px; }
@@ -759,7 +761,7 @@
   <ul>
     <li><strong>L'accord en vigueur avant la signature du protocole.</strong> La Cour de cassation exige que l'accord autorisant le vote électronique soit applicable au moment où le protocole préélectoral est signé (Cass. soc., 5 nov. 2025, n° 24-60.169). Un accord s'applique le lendemain de son dépôt, sauf clause contraire (article L2261-1) : signez-le et déposez-le avant la première réunion de négociation. Notre <a href="/modeles/accord-vote-electronique-cse.html">modèle d'accord de vote électronique pour le CSE</a> peut servir de base.</li>
     <li><strong>La décision unilatérale, seulement à défaut d'accord.</strong> Lorsqu'il existe des délégués syndicaux, l'employeur ne peut décider seul qu'après une tentative loyale de négociation (Cass. soc., 13 janv. 2021, n° 19-23.533). Un cahier des charges est établi et tenu à la disposition des salariés (article R2314-5).</li>
-    <li><strong>L'expertise indépendante.</strong> Le système est soumis à une expertise indépendante avant sa mise en place ou toute modification substantielle (article R2314-9). Elle n'est pas à refaire à chaque élection sans modification substantielle (Cass. soc., 26 mars 2025), mais elle doit porter sur les conditions concrètes du scrutin dans l'entreprise, pas seulement sur le logiciel (Cass. soc., 7 oct. 2026, n° 24-60.207).</li>
+    <li><strong>L'expertise indépendante.</strong> Le système est soumis à une expertise indépendante avant sa mise en place ou toute modification substantielle (article R2314-9). Sans modification substantielle, la Cour de cassation n'impose pas de la refaire à chaque scrutin (Cass. soc., 26 mars 2025, décision rendue pour une autre instance élue ; la CNIL recommande toutefois une expertise à chaque élection pour les scrutins les plus sensibles), mais elle doit porter sur les conditions concrètes du scrutin dans l'entreprise, pas seulement sur le logiciel (Cass. soc., 7 oct. 2026, n° 24-60.207).</li>
     <li><strong>Le protocole et la CNIL.</strong> Le protocole mentionne l'accord qui autorise le vote électronique et, s'il est choisi, le nom du prestataire ; la description détaillée du système lui est annexée (article R2314-13). L'employeur informe les syndicats représentatifs de l'accomplissement des formalités auprès de la CNIL (article R2314-11). La CNIL a mis à jour sa recommandation sur la sécurité du vote par correspondance électronique en 2026 ; elle s'applique aux nouveaux scrutins.</li>
     <li><strong>L'information de chaque salarié.</strong> Chaque salarié dispose d'une notice d'information détaillée, et les membres du bureau de vote comme ceux de la délégation du personnel sont formés au système (article R2314-12). Un simple affichage de la notice ne suffit pas (Cass. soc., 17 sept. 2025, n° 24-10.990).</li>
     <li><strong>Le jour du vote.</strong> Une cellule d'assistance technique veille au bon fonctionnement du système (article R2314-10). Avant l'ouverture, en présence des représentants des listes, elle teste le système et vérifie que l'urne est vide, scellée et chiffrée (article R2314-15). Les fichiers restent ensuite sous scellés jusqu'à l'expiration du délai de recours (article R2314-17).</li>
@@ -826,6 +828,9 @@
       <a href="/outils/simulateur-repartition-sieges-cse.html">Simulateur de répartition des sièges</a>
       <a href="/modeles/accord-vote-electronique-cse.html">Modèle d&#x27;accord de vote électronique</a>
       <a href="/blog/prix-vote-electronique-cse.html">Prix du vote électronique CSE</a>
+      <a href="/blog/vote-electronique-cse-jurisprudence-2026.html">Vote électronique : la jurisprudence 2025-2026</a>
+      <a href="/blog/pv-election-cse-second-tour-quorum.html">PV, quorum et second tour</a>
+      <a href="/referendum-entreprise-vote-en-ligne.html">Référendum d&#x27;entreprise en ligne</a>
     </div>
   </section>
 

@@ -18,6 +18,9 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 - [Simulateur de repartition des sieges CSE](https://www.pulsework.app/outils/simulateur-repartition-sieges-cse.html): Outil gratuit de calcul des sieges par liste (quotient electoral puis plus forte moyenne).
 - [Modele d'accord de vote electronique CSE](https://www.pulsework.app/modeles/accord-vote-electronique-cse.html): Modele complet d'accord d'entreprise pour mettre en place le vote electronique (texte en ligne et version Word).
 - [Prix du vote electronique CSE](https://www.pulsework.app/blog/prix-vote-electronique-cse.html): Guide des tarifs du vote electronique pour les elections du CSE (prix publics releves en decembre 2026, criteres de devis).
+- [Jurisprudence du vote electronique CSE 2025-2026](https://www.pulsework.app/blog/vote-electronique-cse-jurisprudence-2026.html): Decisions recentes de la Cour de cassation sur le vote electronique aux elections du CSE (accord avant le protocole preelectoral, expertise du deploiement, notice) et recommandation CNIL 2026.
+- [PV des elections du CSE, quorum et second tour](https://www.pulsework.app/blog/pv-election-cse-second-tour-quorum.html): Guide pratique du proces-verbal (cerfa), du quorum, du second tour et du PV de carence.
+- [Referendum d'entreprise en ligne](https://www.pulsework.app/referendum-entreprise-vote-en-ligne.html): Organiser un referendum d'entreprise par vote electronique avec Pulse Vote (cas prevus par le Code du travail, majorites, deroule).
 
 ## Applications Complementaires
 

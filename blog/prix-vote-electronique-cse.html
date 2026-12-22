@@ -322,6 +322,8 @@
     /* Plaquette et démo */
     .devis-list { list-style: none; padding: 0; margin: 22px 0 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; }
     @media (max-width: 700px) { .devis-list { grid-template-columns: 1fr; } }
+    a.tool-card { display: block; text-decoration: none; color: inherit; transition: border-color .2s ease, transform .2s ease; }
+    a.tool-card:hover { border-color: var(--accent-2); transform: translateY(-2px); }
     .lead-box { display: grid; grid-template-columns: 230px 1fr; gap: 40px; align-items: center; background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 22px; padding: 34px; }
     .lead-box img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--glass-border); box-shadow: 0 16px 40px rgba(20,18,43,.12); }
     .section .lead-box h2, .section .demo-box h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); margin-bottom: 10px; }
@@ -859,6 +861,9 @@
       <a href="/outils/simulateur-repartition-sieges-cse.html">Simulateur de répartition des sièges</a>
       <a href="/outils/retroplanning-elections-cse.html">Rétroplanning des élections CSE</a>
       <a href="/modeles/accord-vote-electronique-cse.html">Modèle d&#x27;accord de vote électronique</a>
+      <a href="/blog/vote-electronique-cse-jurisprudence-2026.html">Vote électronique : la jurisprudence 2025-2026</a>
+      <a href="/blog/pv-election-cse-second-tour-quorum.html">PV, quorum et second tour</a>
+      <a href="/referendum-entreprise-vote-en-ligne.html">Référendum d&#x27;entreprise en ligne</a>
     </div>
   </section>
 
