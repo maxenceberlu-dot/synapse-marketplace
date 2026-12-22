@@ -36,7 +36,7 @@
   "operatingSystem": "Web",
   "url": "https://www.pulsework.app/vote-electronique-cse.html",
   "description": "Plateforme de vote électronique pour les élections du CSE, les votes en séance, les référendums d'entreprise et les consultations des salariés. Vote 100 % en ligne, secret du vote garanti, conforme au Code du travail et à la recommandation de la CNIL, base de données hébergée à Paris chez un hébergeur certifié SOC 2 Type II.",
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-22",
   "author": {
     "@type": "Organization",
     "name": "Pulse",
@@ -94,7 +94,7 @@
       "name": "Le vote électronique est-il autorisé pour les élections du CSE ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. L'article L2314-26 du Code du travail autorise le vote électronique pour élire les membres du CSE, sur le lieu de travail ou à distance, dès lors qu'un accord d'entreprise le prévoit ou, à défaut, que l'employeur le décide. Les conditions de mise en œuvre sont fixées par les articles R2314-5 et suivants, complétés par la recommandation de la CNIL du 25 avril 2019. Pulse Vote est conçu pour respecter l'ensemble de ces exigences."
+        "text": "Oui. L'article L2314-26 du Code du travail autorise le vote électronique pour élire les membres du CSE, sur le lieu de travail ou à distance, dès lors qu'un accord d'entreprise le prévoit ou, à défaut, que l'employeur le décide. Les conditions de mise en œuvre sont fixées par les articles R2314-5 et suivants, complétés par la recommandation de la CNIL du 19 mars 2026 (délibération n° 2026-045), qui remplace celle de 2019. Pulse Vote est conçu pour respecter l'ensemble de ces exigences."
       }
     },
     {
@@ -126,7 +126,7 @@
       "name": "L'expertise indépendante est-elle obligatoire à chaque élection ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le système de vote doit être expertisé avant sa mise en place et après toute modification substantielle. Une nouvelle expertise n'est pas obligatoire avant chaque élection si le système n'a pas été modifié de façon substantielle depuis la précédente (Cass. soc., 26 mars 2025). Pulse vous remet le rapport d'expertise de son système avant votre scrutin."
+        "text": "Le système de vote doit être soumis à une expertise indépendante avant sa mise en place et après toute modification substantielle (article R2314-9 du Code du travail). Cette expertise doit porter sur le déploiement concret du système pour le scrutin organisé dans l'entreprise, et pas seulement sur le logiciel (Cass. soc., 7 octobre 2026, n° 24-60.207). En revanche, en l'absence de modification substantielle, une nouvelle expertise n'est pas exigée à chaque élection (Cass. soc., 26 mars 2025). Avec Pulse, l'expertise indépendante de votre scrutin est incluse dans le devis."
       }
     },
     {
@@ -381,6 +381,8 @@
     /* Plaquette et démo */
     .devis-list { list-style: none; padding: 0; margin: 22px 0 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; }
     @media (max-width: 700px) { .devis-list { grid-template-columns: 1fr; } }
+    a.tool-card { display: block; text-decoration: none; color: inherit; transition: border-color .2s ease, transform .2s ease; }
+    a.tool-card:hover { border-color: var(--accent-2); transform: translateY(-2px); }
     .lead-box { display: grid; grid-template-columns: 230px 1fr; gap: 40px; align-items: center; background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 22px; padding: 34px; }
     .lead-box img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--glass-border); box-shadow: 0 16px 40px rgba(20,18,43,.12); }
     .section .lead-box h2, .section .demo-box h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); margin-bottom: 10px; }
@@ -686,11 +688,11 @@
   <!-- ============ CONFORMITÉ ============ -->
   <section class="section" id="conformite">
     <h2>La loi est exigeante. Pulse s'en charge.</h2>
-    <p>Le vote électronique aux élections du CSE est encadré par le Code du travail (articles L2314-26 et R2314-5 et suivants) et par la recommandation de la CNIL du 25 avril 2019. Chaque exigence est couverte par la plateforme ou par notre accompagnement.</p>
+    <p>Le vote électronique aux élections du CSE est encadré par le Code du travail (articles L2314-26 et R2314-5 et suivants) et par la recommandation de la CNIL du 19 mars 2026 sur le vote par correspondance électronique (délibération n° 2026-045, qui remplace celle du 25 avril 2019). Chaque exigence est couverte par la plateforme ou par notre accompagnement.</p>
     <div class="law">
       <div class="law-hd"><div>Ce que la loi exige</div><div>Ce que fait Pulse</div></div>
       <div class="law-row"><div class="law-req">Un accord autorisant le vote électronique</div><div class="law-do"><svg><use href="#ck"/></svg>Modèle de clauses prêt à intégrer à votre accord d'entreprise et à votre protocole d'accord préélectoral.</div></div>
-      <div class="law-row"><div class="law-req">Une expertise indépendante du système</div><div class="law-do"><svg><use href="#ck"/></svg>Incluse : le système est audité par un expert indépendant avant votre scrutin.</div></div>
+      <div class="law-row"><div class="law-req">Une expertise indépendante du système</div><div class="law-do"><svg><use href="#ck"/></svg>Incluse : un expert indépendant audite le système et son déploiement pour votre scrutin, avant l'ouverture du vote.</div></div>
       <div class="law-row"><div class="law-req">Le secret absolu du vote</div><div class="law-do"><svg><use href="#ck"/></svg>Fichier des électeurs et urne séparés, bulletin chiffré dès l'appareil du salarié : personne, pas même Pulse, ne peut relier un vote à un électeur.</div></div>
       <div class="law-row"><div class="law-req">Une authentification fiable</div><div class="law-do"><svg><use href="#ck"/></svg>Identifiants personnels transmis par deux canaux distincts (e-mail et SMS) : un salarié, un seul vote.</div></div>
       <div class="law-row"><div class="law-req">Le contrôle du bureau de vote</div><div class="law-do"><svg><use href="#ck"/></svg>Urne électronique scellée à l'ouverture et à la clôture, émargement consultable en temps réel, dépouillement avec les seules clés remises aux membres du bureau.</div></div>
@@ -732,11 +734,39 @@
     <h2>Comment se déroule une élection avec Pulse ?</h2>
     <p>Un chef de projet dédié vous accompagne à chaque étape, du lancement jusqu'au procès-verbal.</p>
     <div class="steps">
-      <div class="step"><div class="step-n">1</div><div><h3>Cadrage</h3><p>Rétroplanning avec les délais légaux, modèle de clauses pour votre accord et votre protocole préélectoral.</p></div></div>
+      <div class="step"><div class="step-n">1</div><div><h3>Cadrage</h3><p><a href="/outils/retroplanning-elections-cse.html">Rétroplanning avec les délais légaux</a>, <a href="/modeles/accord-vote-electronique-cse.html">modèle de clauses pour votre accord</a> et votre protocole préélectoral.</p></div></div>
       <div class="step"><div class="step-n">2</div><div><h3>Paramétrage</h3><p>Collèges et sièges, listes électorales importées depuis votre SIRH, listes de candidats contrôlées.</p></div></div>
       <div class="step"><div class="step-n">3</div><div><h3>Expertise et formation</h3><p>Audit par un expert indépendant, formation du bureau de vote, remise des clés, scellement de l'urne.</p></div></div>
       <div class="step"><div class="step-n">4</div><div><h3>Vote</h3><p>Identifiants par e-mail et SMS, vote sur mobile ou ordinateur, participation en direct et relances.</p></div></div>
-      <div class="step"><div class="step-n">5</div><div><h3>Résultats</h3><p>Dépouillement par le bureau, sièges et représentativité calculés, PV Cerfa, archivage sous scellés.</p></div></div>
+      <div class="step"><div class="step-n">5</div><div><h3>Résultats</h3><p>Dépouillement par le bureau, <a href="/outils/simulateur-repartition-sieges-cse.html">sièges</a> et représentativité calculés, PV Cerfa, archivage sous scellés.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============ OUTILS GRATUITS ============ -->
+  <section class="section" id="outils">
+    <h2>Préparez vos élections : outils et modèles gratuits</h2>
+    <p>Que vous choisissiez Pulse Vote ou non, ces ressources vous aident à organiser des élections du CSE sans erreur de procédure.</p>
+    <div class="use-grid">
+      <a class="use-card tool-card" href="/outils/retroplanning-elections-cse.html">
+        <div class="use-ic"><svg viewBox="0 0 24 24"><path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></svg></div>
+        <h3>Rétroplanning des élections CSE</h3>
+        <p>Saisissez la date du premier tour : toutes les échéances légales, de l'information du personnel à la transmission des procès-verbaux.</p>
+      </a>
+      <a class="use-card tool-card" href="/outils/simulateur-repartition-sieges-cse.html">
+        <div class="use-ic"><svg viewBox="0 0 24 24"><path d="M4 19V10"/><path d="M10 19V5"/><path d="M16 19v-6"/><path d="M21 19H3"/></svg></div>
+        <h3>Simulateur de répartition des sièges</h3>
+        <p>Quotient électoral et plus forte moyenne : calculez les sièges obtenus par chaque liste, collège par collège.</p>
+      </a>
+      <a class="use-card tool-card" href="/modeles/accord-vote-electronique-cse.html">
+        <div class="use-ic"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+        <h3>Modèle d'accord de vote électronique</h3>
+        <p>Un accord complet, clause par clause, à adapter à votre entreprise et à signer avant le protocole préélectoral.</p>
+      </a>
+      <a class="use-card tool-card" href="/blog/prix-vote-electronique-cse.html">
+        <div class="use-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5a3 3 0 0 0-5.5 1.7c0 3.3 5.5 1.6 5.5 4.6a3 3 0 0 1-5.5 1.2M12 6v1.5M12 16.5V18"/></svg></div>
+        <h3>Combien coûte le vote électronique ?</h3>
+        <p>Ce qui fait varier le prix, les tarifs publics du marché et la liste des points à vérifier dans un devis.</p>
+      </a>
     </div>
   </section>
 
@@ -866,11 +896,11 @@
   <!-- ============ FAQ ============ -->
   <section class="section" id="faq">
     <h2>Questions fréquentes sur le vote électronique CSE</h2>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Le vote électronique est-il autorisé pour les élections du CSE ?</div><div class="faq-answer"><p>Oui. L'article L2314-26 du Code du travail autorise le vote électronique pour élire les membres du CSE, sur le lieu de travail ou à distance, dès lors qu'un accord d'entreprise le prévoit ou, à défaut, que l'employeur le décide. Les conditions de mise en œuvre sont fixées par les articles R2314-5 et suivants, complétés par la recommandation de la CNIL du 25 avril 2019. Pulse Vote est conçu pour respecter l'ensemble de ces exigences.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Le vote électronique est-il autorisé pour les élections du CSE ?</div><div class="faq-answer"><p>Oui. L'article L2314-26 du Code du travail autorise le vote électronique pour élire les membres du CSE, sur le lieu de travail ou à distance, dès lors qu'un accord d'entreprise le prévoit ou, à défaut, que l'employeur le décide. Les conditions de mise en œuvre sont fixées par les articles R2314-5 et suivants, complétés par la recommandation de la CNIL du 19 mars 2026 (délibération n° 2026-045), qui remplace celle de 2019. Pulse Vote est conçu pour respecter l'ensemble de ces exigences.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Faut-il un accord pour passer au vote électronique ?</div><div class="faq-answer"><p>Le recours au vote électronique est prévu par un accord d'entreprise ou de groupe ou, à défaut, par une décision de l'employeur. Ses modalités pratiques (dates, horaires, collèges, déroulement) figurent ensuite dans le protocole d'accord préélectoral. Pulse vous fournit un modèle de clauses prêt à intégrer.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">L'accord doit-il être signé avant le protocole d'accord préélectoral ?</div><div class="faq-answer"><p>Oui. Le protocole d'accord préélectoral ne peut prévoir le vote électronique que si l'accord qui le met en place est déjà en vigueur au moment de sa signature. À défaut, les élections sont exposées à un risque d'annulation (Cass. soc., 5 novembre 2025, n° 24-60.169). Pulse vous remet un rétroplanning qui place la signature de l'accord avant la négociation du protocole.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Quel délai prévoir pour organiser les élections du CSE ?</div><div class="faq-answer"><p>Le premier tour doit se tenir au plus tard le 90e jour suivant l'information du personnel sur l'organisation des élections (article L2314-4 du Code du travail). Avec le vote électronique, il faut aussi que l'accord qui le met en place soit signé avant le protocole préélectoral, et que le système ait été expertisé avant le scrutin. Lancez donc le projet plusieurs mois avant la fin des mandats en cours : Pulse établit avec vous le rétroplanning complet.</p></div></div>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">L'expertise indépendante est-elle obligatoire à chaque élection ?</div><div class="faq-answer"><p>Le système de vote doit être expertisé avant sa mise en place et après toute modification substantielle. Une nouvelle expertise n'est pas obligatoire avant chaque élection si le système n'a pas été modifié de façon substantielle depuis la précédente (Cass. soc., 26 mars 2025). Pulse vous remet le rapport d'expertise de son système avant votre scrutin.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">L'expertise indépendante est-elle obligatoire à chaque élection ?</div><div class="faq-answer"><p>Le système de vote doit être soumis à une expertise indépendante avant sa mise en place et après toute modification substantielle (article R2314-9 du Code du travail). Cette expertise doit porter sur le déploiement concret du système pour le scrutin organisé dans l'entreprise, et pas seulement sur le logiciel (Cass. soc., 7 octobre 2026, n° 24-60.207). En revanche, en l'absence de modification substantielle, une nouvelle expertise n'est pas exigée à chaque élection (Cass. soc., 26 mars 2025). Avec Pulse, l'expertise indépendante de votre scrutin est incluse dans le devis.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment le secret du vote est-il garanti ?</div><div class="faq-answer"><p>Le fichier des électeurs (qui a voté) et l'urne (ce qui a été voté) sont deux bases séparées. Le bulletin est chiffré dès l'appareil du salarié et ne peut être déchiffré qu'avec les clés remises aux membres du bureau de vote, au moment du dépouillement. Personne, pas même Pulse, ne peut relier un vote à un électeur.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment éviter qu'un salarié vote deux fois ?</div><div class="faq-answer"><p>Chaque électeur reçoit des identifiants personnels, transmis par deux canaux distincts (e-mail et SMS). Dès que son vote est enregistré, il est émargé automatiquement et ne peut plus voter pour ce scrutin. Il reçoit un accusé de réception.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Les salariés sans e-mail professionnel ou sans ordinateur peuvent-ils voter ?</div><div class="faq-answer"><p>Oui. Leurs identifiants peuvent leur être envoyés par SMS et ils votent depuis leur smartphone, sans application à installer. Pour ceux qui n'ont ni ordinateur ni smartphone, l'entreprise peut mettre un ordinateur à disposition : le vote reste 100 % en ligne, sur la plateforme.</p></div></div>
@@ -878,7 +908,7 @@
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Comment les résultats sont-ils calculés ?</div><div class="faq-answer"><p>À la clôture, le bureau de vote déclenche le dépouillement avec ses clés. Pulse calcule automatiquement le quotient électoral, la répartition des sièges à la plus forte moyenne en tenant compte des ratures, et l'audience de chaque organisation syndicale pour la représentativité. Les procès-verbaux Cerfa sont générés, prêts à être transmis.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Pulse Vote sert-il aussi en dehors des élections ?</div><div class="faq-answer"><p>Oui. Lorsque le CSE vote à bulletin secret en séance, par exemple pour un avis que le Code du travail impose de rendre au scrutin secret ou pour une désignation, les élus votent depuis leur mobile, y compris en visioconférence. L'entreprise peut aussi organiser des référendums, par exemple pour valider un accord, et le CSE consulter les salariés sur les activités sociales et culturelles.</p></div></div>
     <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Où sont hébergées les données et combien de temps sont-elles conservées ?</div><div class="faq-answer"><p>La base de données est hébergée à Paris (région AWS eu-west-3) chez Supabase, hébergeur certifié SOC 2 Type II, et les données sont chiffrées. Après le scrutin, les fichiers sont conservés sous scellés jusqu'à l'expiration des délais de recours ou, en cas de contentieux, jusqu'à la décision définitive, puis détruits. Un accord de traitement des données (DPA) conforme au RGPD est signé avec chaque client.</p></div></div>
-    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Combien coûte Pulse Vote ?</div><div class="faq-answer"><p>Pulse Vote est proposé sur devis. Le tarif dépend de votre effectif, du nombre de collèges, de tours et de scrutins. Le devis comprend toujours l'expertise indépendante, le paramétrage, l'assistance pendant le scrutin, la formation du bureau de vote et les procès-verbaux. Demandez une démo : nous vous adressons une proposition chiffrée adaptée à vos élections.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Combien coûte Pulse Vote ?</div><div class="faq-answer"><p>Pulse Vote est proposé sur devis. Le tarif dépend de votre effectif, du nombre de collèges, de tours et de scrutins. Le devis comprend toujours l'expertise indépendante, le paramétrage, l'assistance pendant le scrutin, la formation du bureau de vote et les procès-verbaux. Demandez une démo : nous vous adressons une proposition chiffrée adaptée à vos élections. Pour situer les prix du marché, lisez notre <a href="/blog/prix-vote-electronique-cse.html">guide des tarifs du vote électronique</a>.</p></div></div>
   </section>
 
   </main>
