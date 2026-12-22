@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sondage anonyme salariés : anonymat et RGPD | Pulse</title>
+  <meta name="description" content="Anonyme ou confidentiel, seuil de répondants, mentions RGPD, rôle du CSE : le guide pour garantir l&#x27;anonymat de vos sondages salariés.">
+  <meta name="author" content="Pulse">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html">
+  <link rel="alternate" hreflang="fr" href="https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html">
+  <meta property="og:title" content="Sondage anonyme des salariés : garantir l&#x27;anonymat et respecter le RGPD">
+  <meta property="og:description" content="Anonyme ou confidentiel, seuil de répondants, mentions RGPD, rôle du CSE : le guide pour garantir l&#x27;anonymat de vos sondages salariés.">
+  <meta property="og:site_name" content="Pulse">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://www.pulsework.app/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sondage anonyme des salariés : garantir l&#x27;anonymat et respecter le RGPD">
+  <meta name="twitter:description" content="Anonyme ou confidentiel, seuil de répondants, mentions RGPD, rôle du CSE : le guide pour garantir l&#x27;anonymat de vos sondages salariés.">
+  <meta name="twitter:image" content="https://www.pulsework.app/og-image.jpg">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.pulsework.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.pulsework.app/blog.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Sondage anonyme et RGPD",
+      "item": "https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Un sondage anonyme est-il soumis au RGPD ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Si les réponses sont réellement anonymes, c'est-à-dire si personne ne peut, en pratique et de façon irréversible, retrouver qui a répondu, même par recoupement, la CNIL considère qu'elles ne sont plus des données personnelles : le RGPD ne s'y applique plus. En revanche, l'envoi des invitations, les journaux de connexion ou les critères de segmentation peuvent constituer des données personnelles. Et si une réidentification reste possible (petite équipe, critères croisés, commentaire reconnaissable), le sondage est seulement confidentiel : base légale, information des salariés, durée de conservation, sécurité et contrat avec le prestataire s'imposent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "À partir de combien de répondants un résultat est-il anonyme ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aucun texte ne fixe ce nombre : ni le RGPD, ni le Code du travail, ni les recommandations de la CNIL consultées pour ce guide. Le seuil minimum de répondants est une bonne pratique, à adapter à la taille des équipes et à appliquer à chaque segment et à chaque combinaison de filtres. Chez Pulse, il est défini avec chaque client, en général 5 répondants par segment, et aucun résultat n'est affiché en dessous. Un seuil ne suffit pas seul : si tous les membres d'un groupe donnent la même réponse, ou si deux segments ne diffèrent que de quelques personnes, des réponses individuelles peuvent se déduire."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'employeur peut-il savoir qui a répondu à un sondage anonyme ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cela dépend de l'outil et de son paramétrage. Ce qui doit rester impossible, c'est de relier une réponse à une personne. Si l'outil sait techniquement qui a déjà répondu, par exemple pour éviter les relances inutiles, cette information ne doit être visible ni des managers ni des RH. Pour les enquêtes de diversité, la CNIL déconseille même de tenir une liste des participants et des non-participants à des fins de relance individualisée. Chez Pulse, les réponses ne sont jamais accessibles individuellement, même par les administrateurs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il informer les salariés avant de lancer un sondage ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. L'article L1222-4 du Code du travail interdit de collecter une information concernant personnellement un salarié par un dispositif qui n'a pas été porté préalablement à sa connaissance. Lorsque le RGPD s'applique, la mention d'information indique notamment l'organisme responsable, la finalité, la base légale, le caractère facultatif des réponses, les destinataires, la durée de conservation et les droits des salariés (article 13 du RGPD). Si le sondage est anonyme dès la collecte, la CNIL recommande d'expliquer que les droits ne pourront plus s'exercer sur les réponses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il consulter le CSE avant un sondage collaborateurs ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans les entreprises d'au moins 50 salariés, le CSE est informé et consulté avant la mise en œuvre de moyens ou techniques permettant un contrôle de l'activité des salariés, et informé avant l'introduction de traitements automatisés de gestion du personnel (article L2312-38 du Code du travail). Il est aussi informé et consulté sur l'introduction de nouvelles technologies et les aménagements importants des conditions de travail (article L2312-8). Le rattachement d'un sondage à ces cas s'apprécie au cas par cas. Associer les élus dès la conception reste une bonne pratique, citée par la CNIL dans sa recommandation sur les enquêtes de diversité."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on poser des questions sur la santé dans un sondage salariés ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il vaut mieux l'éviter. Les données de santé sont des données sensibles dont le traitement est interdit par principe (article 9 du RGPD), sauf exceptions comme le consentement explicite. La CNIL rappelle que l'employeur et le service RH n'ont pas le droit de détenir des informations médicales sur le personnel, sauf accident du travail ou maladie professionnelle. Une enquête sur les risques psychosociaux interroge plutôt les conditions de travail (charge, autonomie, soutien, relations), avec le CSE et le service de prévention et de santé au travail, et ne produit que des résultats agrégés."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps conserver les réponses d'un sondage collaborateurs ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aucun texte ne fixe de durée pour un sondage d'engagement : l'organisme la définit en fonction de la finalité, rappelle la CNIL. Pour les enquêtes de mesure de la diversité, la CNIL donne l'exemple d'une durée maximale de six mois après la clôture, qu'elle juge suffisante pour analyser les réponses. Les résultats statistiques réellement anonymes peuvent ensuite être conservés sans limite de durée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les commentaires libres d'un sondage anonyme sont-ils vraiment anonymes ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pas toujours. Un commentaire peut contenir un prénom, un événement précis ou une situation que tout le service reconnaît. La CNIL range les commentaires parmi les données personnelles et recommande, pour les enquêtes de diversité, de limiter les zones de commentaires libres. Limitez le nombre de questions ouvertes, demandez aux répondants de ne citer personne, relisez les verbatims et masquez les éléments identifiants avant toute diffusion."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Sondage anonyme des salariés : garantir l'anonymat et respecter le RGPD",
+  "description": "Anonyme ou confidentiel, seuil de répondants, mentions RGPD, rôle du CSE : le guide pour garantir l'anonymat de vos sondages salariés.",
+  "image": "https://www.pulsework.app/og-image.jpg",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "inLanguage": "fr-FR",
+  "author": {
+    "@type": "Organization",
+    "name": "Pulse",
+    "url": "https://www.pulsework.app"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pulse",
+    "url": "https://www.pulsework.app",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.pulsework.app/og-image.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html"
+  },
+  "about": [
+    "Sondage anonyme des salariés",
+    "RGPD",
+    "Anonymisation des données"
+  ],
+  "keywords": [
+    "sondage anonyme salariés",
+    "enquête satisfaction employé anonyme",
+    "feedback anonyme des employés",
+    "questionnaire anonyme RGPD",
+    "anonymat enquête collaborateurs",
+    "seuil d'anonymat sondage"
+  ]
+}
+  </script>
+  <link rel="help" type="text/markdown" href="/llms.txt" title="LLM Information">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="help" type="text/markdown" href="/llms.txt" title="LLM Information">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <style>
+    :root {
+      --bg-primary: #06060a; --bg-secondary: #0c0c14;
+      --bg-card: rgba(255,255,255,0.03); --glass: rgba(255,255,255,0.04); --glass-border: rgba(255,255,255,0.08);
+      --text-primary: #f0f0f5; --text-secondary: rgba(240,240,245,0.6); --text-tertiary: rgba(240,240,245,0.35);
+      --accent-1: #6c5ce7; --accent-2: #fd79a8; --accent-3: #00cec9; --accent-4: #fd79a8; --accent-5: #a855f7;
+      --gradient-primary: linear-gradient(135deg, #6c5ce7, #fd79a8);
+      --gradient-hero: linear-gradient(160deg, #6c5ce7 0%, #a855f7 30%, #fd79a8 60%, #e84393 100%);
+      --radius-sm: 8px; --radius-md: 14px; --radius-lg: 20px; --radius-xl: 28px;
+      --font-display: 'Space Grotesk', sans-serif; --font-body: 'Inter', sans-serif;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--bg-primary); color: var(--text-primary); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    .bg-mesh { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; overflow: hidden; }
+    .bg-mesh .orb { position: absolute; border-radius: 50%; filter: blur(80px); animation: orbFloat 20s ease-in-out infinite; }
+    .bg-mesh .orb:nth-child(1) { width: 600px; height: 600px; background: radial-gradient(circle, rgba(108,92,231,0.15), transparent 70%); top: -200px; left: -100px; }
+    .bg-mesh .orb:nth-child(2) { width: 500px; height: 500px; background: radial-gradient(circle, rgba(253,121,168,0.1), transparent 70%); bottom: -150px; right: -100px; animation-delay: -7s; }
+    .bg-mesh .orb:nth-child(3) { width: 400px; height: 400px; background: radial-gradient(circle, rgba(168,85,247,0.08), transparent 70%); top: 50%; left: 50%; animation-delay: -14s; }
+    @keyframes orbFloat { 0%, 100% { transform: translate(0, 0) scale(1); } 33% { transform: translate(30px, -30px) scale(1.05); } 66% { transform: translate(-20px, 20px) scale(0.95); } }
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 16px 40px; display: flex; align-items: center; justify-content: space-between; background: rgba(6,6,10,0.8); backdrop-filter: blur(20px); border-bottom: 1px solid var(--glass-border); }
+    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-primary); }
+    .nav-logo-icon { width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(135deg, #6c5ce7, #a855f7, #e84393); display: flex; align-items: center; justify-content: center; position: relative; overflow: visible; box-shadow: 0 0 20px rgba(232,67,147,0.25), 0 0 40px rgba(108,92,231,0.15); }
+    .nav-logo-icon svg { width: 22px; height: 22px; overflow: visible; }
+    .nav-logo-icon .heart-main { transform-origin: 12px 12px; animation: heartbeat 2.4s ease-in-out infinite; }
+    .nav-logo-icon .pulse-glow { transform-origin: 12px 12px; animation: glowPulse 2.4s ease-in-out infinite; }
+    .nav-logo-icon .ecg-line { stroke-dasharray: 50; stroke-dashoffset: 0; animation: ecgDraw 2.4s ease-in-out infinite; }
+    @keyframes heartbeat { 0% { transform: scale(1); } 7% { transform: scale(1.15); } 14% { transform: scale(1); } 21% { transform: scale(1.1); } 28% { transform: scale(1); } 100% { transform: scale(1); } }
+    @keyframes glowPulse { 0% { opacity: 0.2; transform: scale(1); } 7% { opacity: 0.5; transform: scale(1.4); } 14% { opacity: 0.2; transform: scale(1); } 21% { opacity: 0.4; transform: scale(1.25); } 28% { opacity: 0.2; transform: scale(1); } 100% { opacity: 0.2; transform: scale(1); } }
+    @keyframes ecgDraw { 0% { stroke-dashoffset: 50; opacity: 0.4; } 15% { stroke-dashoffset: 0; opacity: 1; } 50% { stroke-dashoffset: 0; opacity: 1; } 65% { stroke-dashoffset: 0; opacity: 0.6; } 100% { stroke-dashoffset: 0; opacity: 0.6; } }
+    @media (prefers-reduced-motion: reduce) { .nav-logo-icon .heart-main, .nav-logo-icon .pulse-glow, .nav-logo-icon .ecg-line { animation: none !important; } .nav-logo-icon .ecg-line { stroke-dashoffset: 0 !important; } }
+    .nav-logo-text { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; }
+    .nav-actions { display: flex; gap: 12px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 50px; font-weight: 600; font-size: 0.85rem; text-decoration: none; cursor: pointer; transition: var(--transition); border: none; font-family: var(--font-body); }
+    .btn-primary { background: var(--gradient-primary); color: white; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(108,92,231,0.3); }
+    .btn-ghost { background: transparent; color: var(--text-secondary); border: 1px solid var(--glass-border); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.05); color: var(--text-primary); }
+    .hero { position: relative; z-index: 1; padding: 160px 40px 80px; max-width: 1200px; margin: 0 auto; text-align: center; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px; background: var(--glass); border: 1px solid var(--glass-border); border-radius: 50px; font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 32px; }
+    .hero-badge-emoji { font-size: 1.2rem; }
+    .hero-badge-highlight { background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 600; }
+    .hero h1 { font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; line-height: 1.1; margin-bottom: 24px; }
+    .gradient-text { background: var(--gradient-hero); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero-subtitle { font-size: 1.15rem; color: var(--text-secondary); max-width: 700px; margin: 0 auto 40px; line-height: 1.7; }
+    .hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .stats { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; max-width: 1000px; margin: 0 auto 80px; padding: 0 40px; }
+    .stat-card { background: var(--bg-card); border: 1px solid var(--glass-border); border-radius: var(--radius-md); padding: 28px; text-align: center; }
+    .stat-number { font-family: var(--font-display); font-size: 2.5rem; font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 8px; }
+    .stat-label { font-size: 0.9rem; color: var(--text-secondary); }
+    .section { position: relative; z-index: 1; max-width: 1000px; margin: 0 auto; padding: 60px 40px; }
+    .section h2 { font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.4rem); font-weight: 700; margin-bottom: 20px; }
+    .section h3 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; margin-bottom: 12px; color: var(--text-primary); }
+    .section p, .section li { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.8; }
+    .section ul { list-style: none; padding: 0; }
+    .section ul li { padding: 10px 0; padding-left: 32px; position: relative; }
+    .section ul li::before { content: '\2713'; position: absolute; left: 0; color: var(--accent-3); font-weight: 700; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 40px; }
+    .feature-card { background: var(--bg-card); border: 1px solid var(--glass-border); border-radius: var(--radius-md); padding: 32px; transition: var(--transition); }
+    .feature-card:hover { background: rgba(255,255,255,0.06); transform: translateY(-4px); }
+    .feature-icon { font-size: 2rem; margin-bottom: 16px; }
+    .feature-card h3 { margin-bottom: 8px; }
+    .feature-card p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6; }
+    .platforms { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 32px; }
+    .platform-badge { display: flex; align-items: center; gap: 8px; padding: 10px 20px; background: var(--glass); border: 1px solid var(--glass-border); border-radius: 50px; font-size: 0.9rem; color: var(--text-secondary); }
+    .faq-item { border-bottom: 1px solid var(--glass-border); padding: 24px 0; }
+    .faq-question { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: var(--text-primary); cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-question::after { content: '+'; font-size: 1.4rem; color: var(--accent-2); transition: var(--transition); }
+    .faq-item.open .faq-question::after { transform: rotate(45deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+    .faq-item.open .faq-answer { max-height: 300px; }
+    .faq-answer p { padding-top: 16px; font-size: 1rem; color: var(--text-secondary); line-height: 1.7; }
+    .cta-section { position: relative; z-index: 1; max-width: 800px; margin: 40px auto 80px; padding: 60px 40px; background: var(--bg-card); border: 1px solid var(--glass-border); border-radius: var(--radius-xl); text-align: center; }
+    .cta-section h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 700; margin-bottom: 16px; }
+    .cta-section p { color: var(--text-secondary); margin-bottom: 32px; font-size: 1.05rem; }
+    .footer { position: relative; z-index: 1; border-top: 1px solid var(--glass-border); padding: 40px; text-align: center; color: var(--text-tertiary); font-size: 0.85rem; }
+    .footer a { color: var(--text-secondary); text-decoration: none; }
+    .footer a:hover { color: var(--text-primary); }
+    @media (max-width: 768px) { .nav { padding: 12px 20px; } .hero { padding: 120px 20px 60px; } .section { padding: 40px 20px; } .stats { padding: 0 20px; } .cta-section { margin: 40px 20px; padding: 40px 24px; } .features-grid { grid-template-columns: 1fr; } .nav-actions .btn-ghost { display: none; } }
+
+    /* ===================== Pulse Vote — page produit ===================== */
+    .vote-hero { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; padding: 150px 40px 60px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 56px; align-items: center; }
+    .vote-hero .hero-badge { margin-bottom: 26px; }
+    .badge-new { display: inline-block; padding: 2px 10px; border-radius: 50px; background: linear-gradient(135deg, #6c5ce7, #a855f7, #e84393); color: #fff; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .vote-hero h1 { font-family: var(--font-display); font-size: clamp(2.3rem, 4.4vw, 3.5rem); font-weight: 800; line-height: 1.08; letter-spacing: -1px; margin-bottom: 22px; }
+    .vote-hero .hero-subtitle { margin: 0 0 32px; max-width: 580px; }
+    .vote-hero .hero-actions { justify-content: flex-start; }
+    .btn-lg { padding: 14px 30px; font-size: .95rem; }
+    .trust-row { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 28px; padding: 0; }
+    .trust-row li { display: inline-flex; align-items: center; gap: 8px; font-size: .88rem; color: var(--text-secondary); }
+    .trust-row svg { width: 17px; height: 17px; flex: none; color: var(--accent-3); }
+
+    /* Maquette du vote sur mobile */
+    .vote-hero-visual { position: relative; display: flex; justify-content: center; padding: 10px 0; }
+    .vote-hero-visual::before { content: ""; position: absolute; width: min(400px, 90vw); height: min(400px, 90vw); border-radius: 50%; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      background: radial-gradient(circle, rgba(108,92,231,.26), rgba(232,67,147,.12) 50%, transparent 70%); }
+    .phone-mock { position: relative; width: 280px; border-radius: 42px; background: #14122b; padding: 10px; box-shadow: 0 30px 80px rgba(20,18,43,.28); }
+    .pm-screen { border-radius: 33px; background: #fff; color: #1a1a2e; padding: 14px 18px 20px; font-family: var(--font-body); }
+    .pm-island { width: 84px; height: 22px; border-radius: 12px; background: #14122b; margin: 0 auto 16px; }
+    .pm-top { display: flex; align-items: center; justify-content: space-between; font-size: .72rem; color: #5b5b73; }
+    .pm-brand { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; color: #1a1a2e; }
+    .pm-dot { width: 18px; height: 18px; border-radius: 6px; background: linear-gradient(135deg, #6c5ce7, #a855f7, #e84393); }
+    .pm-step { font-size: .68rem; font-weight: 700; color: #6c5ce7; }
+    .pm-title { margin-top: 16px; font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; line-height: 1.25; }
+    .pm-chip { display: inline-block; margin-top: 10px; padding: 3px 10px; border-radius: 50px; background: #f1effd; color: #5a4bd1; font-size: .68rem; font-weight: 600; }
+    .pm-opt { display: flex; align-items: center; gap: 10px; margin-top: 10px; padding: 11px 12px; border: 1.5px solid #e3e5ee; border-radius: 12px; }
+    .pm-opt b { display: block; font-size: .82rem; }
+    .pm-opt small { font-size: .7rem; color: #5b5b73; }
+    .pm-radio { width: 16px; height: 16px; flex: none; border-radius: 50%; border: 2px solid #c9c6e8; }
+    .pm-opt.sel { border-color: #6c5ce7; background: #f6f4ff; }
+    .pm-opt.sel .pm-radio { border-color: #6c5ce7; background: radial-gradient(circle, #6c5ce7 42%, transparent 48%); }
+    .pm-btn { margin-top: 16px; padding: 12px; border-radius: 12px; background: linear-gradient(135deg, #6c5ce7, #a855f7, #e84393); color: #fff; text-align: center; font-weight: 700; font-size: .85rem; }
+    .pm-sec { margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: .7rem; color: #5b5b73; }
+    .pm-sec svg { width: 12px; height: 12px; }
+    .float-card { position: absolute; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; background: var(--bg-secondary); border: 1px solid var(--glass-border); box-shadow: 0 12px 30px rgba(20,18,43,.12); font-size: .76rem; line-height: 1.35; color: var(--text-secondary); }
+    .float-card b { color: var(--text-primary); font-size: .82rem; }
+    .phone-wrap { position: relative; }
+    .float-card.fc1 { right: calc(100% - 22px); top: 25%; white-space: nowrap; }
+    .float-card.fc2 { left: calc(100% - 22px); bottom: 21%; white-space: nowrap; }
+    .fc-ic { width: 30px; height: 30px; flex: none; border-radius: 9px; display: flex; align-items: center; justify-content: center; background: rgba(0,168,168,.12); color: #00a8a8; }
+    .fc-ic svg { width: 16px; height: 16px; }
+
+    /* Usages */
+    .use-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 32px; }
+    .use-card { background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 18px; padding: 26px 26px 24px; }
+    .use-ic { width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #6c5ce7, #a855f7, #e84393); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+    .use-ic svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .section .use-card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .section .use-card p { font-size: .97rem; line-height: 1.65; }
+    .use-card a, .also a { color: var(--accent-2); font-weight: 600; text-decoration: none; }
+
+    /* Tableau de conformité */
+    .law { margin-top: 30px; background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 18px; overflow: hidden; }
+    .law-hd, .law-row { display: grid; grid-template-columns: 290px 1fr; }
+    .law-hd { background: rgba(108,92,231,.07); border-bottom: 1px solid var(--glass-border); }
+    .law-hd div { padding: 12px 22px; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-secondary); }
+    .law-hd div + div { color: var(--accent-2); }
+    .law-row + .law-row { border-top: 1px solid var(--glass-border); }
+    .law-row > div { padding: 15px 22px; font-size: .97rem; line-height: 1.6; }
+    .law-req { font-weight: 600; color: var(--text-primary); border-right: 1px solid var(--glass-border); }
+    .law-do { position: relative; padding-left: 54px !important; color: var(--text-secondary); }
+    .law-do svg { position: absolute; left: 22px; top: 18px; width: 18px; height: 18px; }
+
+    /* Déroulé */
+    .steps { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin-top: 34px; }
+    .steps::before { content: ""; position: absolute; left: 10%; right: 10%; top: 22px; height: 2px; background: linear-gradient(90deg, #6c5ce7, #a855f7, #e84393); opacity: .35; }
+    .step { position: relative; text-align: center; }
+    .step-n { position: relative; width: 44px; height: 44px; margin: 0 auto; border-radius: 50%; background: var(--bg-secondary); border: 2px solid var(--accent-2); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 800; color: var(--accent-2); }
+    .section .step h3 { margin: 14px 0 6px; font-size: 1.05rem; }
+    .section .step p { font-size: .88rem; line-height: 1.55; }
+
+    /* Organisateurs / salariés */
+    .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 30px; }
+    .duo-card { background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 18px; padding: 26px 28px 14px; }
+    .section .duo-card h3 { font-size: 1.2rem; margin-bottom: 6px; }
+    .section .duo-card ul li { font-size: .96rem; line-height: 1.55; padding: 8px 0 8px 30px; }
+
+    /* Plaquette et démo */
+    .devis-list { list-style: none; padding: 0; margin: 22px 0 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; }
+    @media (max-width: 700px) { .devis-list { grid-template-columns: 1fr; } }
+    a.tool-card { display: block; text-decoration: none; color: inherit; transition: border-color .2s ease, transform .2s ease; }
+    a.tool-card:hover { border-color: var(--accent-2); transform: translateY(-2px); }
+    .lead-box { display: grid; grid-template-columns: 230px 1fr; gap: 40px; align-items: center; background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 22px; padding: 34px; }
+    .lead-box img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--glass-border); box-shadow: 0 16px 40px rgba(20,18,43,.12); }
+    .section .lead-box h2, .section .demo-box h2 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); margin-bottom: 10px; }
+    .demo-box { display: grid; grid-template-columns: .85fr 1.15fr; gap: 44px; background: var(--bg-secondary); border: 1px solid var(--glass-border); border-radius: 22px; padding: 38px; }
+    .section .demo-aside ul { margin-top: 18px; }
+    .section .demo-aside li { font-size: .97rem; padding: 7px 0 7px 30px; }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+    .form-grid .full { grid-column: 1 / -1; }
+    .fg label { display: block; margin-bottom: 6px; font-size: .8rem; font-weight: 600; color: var(--text-secondary); }
+    .fg input, .fg select, .fg textarea { width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--glass-border); background: var(--input-bg, rgba(255,255,255,.04)); color: var(--text-primary); font-family: var(--font-body); font-size: .92rem; outline: none; transition: border-color .2s, box-shadow .2s; }
+    .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--accent-2); box-shadow: 0 0 0 3px rgba(108,92,231,.15); }
+    .fg input.invalid { border-color: #d33; }
+    .fg textarea { min-height: 96px; resize: vertical; }
+    .form-submit { width: 100%; justify-content: center; margin-top: 18px; padding: 14px 24px; font-size: .95rem; }
+    .form-submit[disabled] { opacity: .7; cursor: wait; }
+    .section .form-note { margin-top: 12px; font-size: .78rem; line-height: 1.5; color: var(--text-tertiary); }
+    .section .form-error { display: none; margin-top: 12px; font-size: .88rem; line-height: 1.5; color: #d33; }
+    .form-error a { color: #d33; }
+    .form-ok { display: none; text-align: center; padding: 24px 10px; }
+    .form-ok.show { display: block; }
+    .section .form-ok h3 { margin: 14px 0 10px; font-size: 1.3rem; }
+    .section .form-ok p { font-size: .97rem; }
+    .form-ok .btn { margin-top: 6px; }
+    .ok-ic { width: 56px; height: 56px; margin: 0 auto; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(0,168,168,.12); color: #00a8a8; }
+    .ok-ic svg { width: 26px; height: 26px; }
+    .also { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .also a { display: inline-block; padding: 10px 20px; border-radius: 8px; background: rgba(108,92,231,.08); border: 1px solid rgba(108,92,231,.25); font-size: .9rem; }
+
+    @media (min-width: 961px) and (max-width: 1180px) { .float-card { display: none; } }
+    @media (max-width: 960px) {
+      .vote-hero { grid-template-columns: 1fr; padding: 120px 20px 40px; gap: 44px; }
+      .use-grid, .duo, .demo-box { grid-template-columns: 1fr; }
+      .lead-box { grid-template-columns: 1fr; padding: 26px; }
+      .lead-box img { max-width: 220px; margin: 0 auto; }
+      .demo-box { padding: 26px; gap: 24px; }
+      .steps { grid-template-columns: 1fr; gap: 4px; }
+      .steps::before { display: none; }
+      .step { display: grid; grid-template-columns: 44px 1fr; gap: 16px; text-align: left; padding: 8px 0; }
+      .section .step h3 { margin-top: 9px; }
+    }
+    @media (max-width: 700px) {
+      .law-hd { display: none; }
+      .law-row { grid-template-columns: 1fr; }
+      .law-req { border-right: 0; padding-bottom: 2px !important; }
+      .law-do { padding-top: 4px !important; }
+      .law-do svg { top: 7px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .float-card { display: none; }
+    }
+
+    .section p a, .section li a, .faq-answer a, .law-do a { color: var(--accent-2); text-decoration: underline; text-underline-offset: 2px; }
+    /* ===== Page : anonymat ===== */
+/* Page : blog/sondage-anonyme-salaries-rgpd.html (classes préfixées anon-) */
+.anon-date {
+  margin: -24px auto 32px;
+  color: var(--text-tertiary);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+}
+
+.anon-article > h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.anon-article > p + p,
+.anon-article > ul + p,
+.anon-article > p + ul,
+.anon-article > .anon-table-wrap + p,
+.anon-article > .law + p {
+  margin-top: 0.85rem;
+}
+
+.anon-article p strong,
+.anon-article li strong {
+  color: var(--text-primary);
+}
+
+.anon-article li a,
+.anon-article p a:not(.btn) {
+  overflow-wrap: anywhere;
+}
+
+.anon-note {
+  color: var(--text-tertiary);
+  font-size: 0.9rem !important;
+  line-height: 1.55 !important;
+}
+
+/* Tableau anonyme / confidentiel */
+.anon-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0 0.75rem;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+}
+
+.anon-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.anon-table caption {
+  caption-side: top;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  color: var(--text-tertiary);
+  font-size: 0.85rem;
+}
+
+.anon-table th,
+.anon-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--glass-border);
+  color: var(--text-secondary);
+}
+
+.anon-table thead th {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.anon-table tbody th {
+  color: var(--text-primary);
+  font-weight: 600;
+  width: 32%;
+}
+
+@media (max-width: 600px) {
+  .anon-date {
+    margin-top: -12px;
+  }
+  .anon-table {
+    font-size: 0.88rem;
+  }
+  .anon-table th,
+  .anon-table td {
+    padding: 0.6rem 0.75rem;
+  }
+}
+
+  </style>
+  <link rel="stylesheet" href="/assets/css/nav-shared.css?v=3">
+<link rel="stylesheet" href="/theme.css">
+<script src="/theme.js"></script>
+</head>
+<body>
+  <div class="bg-mesh"><div class="orb"></div><div class="orb"></div><div class="orb"></div></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="vg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6c5ce7"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#e84393"/></linearGradient>
+      <symbol id="ck" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="url(#vg)"/><path d="M4.6 8.3l2.2 2.2 4.6-4.8" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+    <a href="/" class="nav-logo">
+      <div class="nav-logo-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ff6b9d"/>
+              <stop offset="30%" stop-color="#ee5a8f"/>
+              <stop offset="65%" stop-color="#c44ecf"/>
+              <stop offset="100%" stop-color="#6c5ce7"/>
+            </linearGradient>
+            <linearGradient id="hhl" x1="20%" y1="0%" x2="80%" y2="80%">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.45)"/>
+              <stop offset="50%" stop-color="rgba(255,255,255,0.1)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+            </linearGradient>
+            <radialGradient id="hglow" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#ff6b9d" stop-opacity="0.5"/>
+              <stop offset="60%" stop-color="#c44ecf" stop-opacity="0.2"/>
+              <stop offset="100%" stop-color="#6c5ce7" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="hshadow" x="-25%" y="-25%" width="150%" height="150%">
+              <feDropShadow dx="0" dy="0.5" stdDeviation="0.8" flood-color="#ff6b9d" flood-opacity="0.4"/>
+            </filter>
+          </defs>
+          <circle cx="12" cy="12" r="11" fill="url(#hglow)" class="pulse-glow"/>
+          <path class="heart-main" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="url(#hg)" filter="url(#hshadow)"/>
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="url(#hhl)" opacity="0.7"/>
+          <path class="ecg-line" d="M4 12.5H7C7.3 12.5 7.5 12.2 7.8 11.8L8.6 9.8C8.8 9.3 9.2 9.3 9.4 9.8L10.8 15.2C11 15.7 11.4 15.7 11.6 15.2L12.5 11.5C12.7 10.8 13 10.8 13.2 11.2L13.8 12.8C14 13.2 14.2 13 14.3 12.7L14.5 12.2H17" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="nav-logo-text">pulse</span>
+    </a>
+    <ul class="nav-links">
+      <li>
+        <button type="button" aria-expanded="false" aria-haspopup="true">Produit <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-inner" style="min-width: 900px;">
+            <a href="/vote-electronique-cse.html" class="nav-dropdown-featured">
+              <span class="nav-featured-badge">Nouveau</span>
+              <span class="nav-featured-text"><strong>Pulse Vote électronique d'entreprise</strong><span>Élections CSE, votes en séance et référendums 100&nbsp;% en ligne</span></span>
+              <svg class="nav-featured-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <div class="nav-dropdown-categories">
+              <div class="nav-dropdown-category">
+                <div class="nav-dropdown-section-title">Écoutez</div>
+                <a href="/sondage-collaborateurs-entreprise.html" class="nav-dropdown-link">Sondages Collaborateurs</a>
+                <a href="/real-time-sentiment-entreprise.html" class="nav-dropdown-link">Baromètre Social</a>
+                <a href="/360-feedback-entreprise.html" class="nav-dropdown-link">Feedback 360°</a>
+                <a href="/ask-the-board-entreprise.html" class="nav-dropdown-link">Ask the Board</a>
+                <a href="/problem-solver-entreprise.html" class="nav-dropdown-link">Problem Solver</a>
+              </div>
+              <div class="nav-dropdown-category">
+                <div class="nav-dropdown-section-title">Mesurez</div>
+                <a href="/performance-review-entretien-individuel-entreprise.html" class="nav-dropdown-link">Performance Review &amp; 1:1</a>
+                <a href="/diversite-inclusion-dei-entreprise.html" class="nav-dropdown-link">DEI Dashboard</a>
+                <a href="/engagement-rse-volontariat-entreprise.html" class="nav-dropdown-link">RSE &amp; Volontariat</a>
+                <a href="/microlearning-quiz-quotidien-entreprise.html" class="nav-dropdown-link">Microlearning</a>
+              </div>
+              <div class="nav-dropdown-category">
+                <div class="nav-dropdown-section-title">Activez</div>
+                <a href="/boite-a-idees-innovation-entreprise.html" class="nav-dropdown-link">Boîte à Idées</a>
+                <a href="/ideation-machine-entreprise.html" class="nav-dropdown-link">Ideation Machine</a>
+                <a href="/hackathon-interne-entreprise.html" class="nav-dropdown-link">Hackathon Interne</a>
+                <a href="/ambassador-boost-entreprise.html" class="nav-dropdown-link">Ambassador Boost</a>
+                <a href="/random-coffee-match-entreprise.html" class="nav-dropdown-link">Random Coffee</a>
+              </div>
+              <div class="nav-dropdown-category">
+                <div class="nav-dropdown-section-title">Gamifier</div>
+                <a href="/quiz-team-building-entreprise.html" class="nav-dropdown-link">Quiz Master</a>
+                <a href="/defi-sportif-bien-etre-entreprise.html" class="nav-dropdown-link">Défis Bien-être</a>
+                <a href="/reconnaissance-collaborateurs-recompenses-entreprise.html" class="nav-dropdown-link">Reconnaissance &amp; Récompenses</a>
+                <a href="/thank-you-plugin-entreprise.html" class="nav-dropdown-link">Thank You Plugin</a>
+                <a href="/secret-santa-entreprise.html" class="nav-dropdown-link">Secret Santa</a>
+                <a href="/pronostics-sportifs-entreprise.html" class="nav-dropdown-link">Pronostics Sportifs</a>
+              </div>
+            </div>
+            <div class="nav-dropdown-footer">
+              <a href="/#apps">Voir toutes les applications &#x2192;</a>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-haspopup="true">Solutions <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-inner" style="min-width:440px;">
+            <div class="nav-dropdown-grid single-col">
+              <a href="/sondage-collaborateurs-entreprise.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(108,92,231,0.12);border-color:rgba(108,92,231,0.2);">&#x1F4CB;</div>
+                <div class="nav-dropdown-text"><h4>Engagement Collaborateur</h4><p>Mesurez et boostez l'engagement avec sondages et gamification</p></div>
+              </a>
+              <a href="/defi-sportif-bien-etre-entreprise.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(0,206,201,0.12);border-color:rgba(0,206,201,0.2);">&#x1F49A;</div>
+                <div class="nav-dropdown-text"><h4>QVCT &amp; Bien-etre</h4><p>Defis bien-etre, barometres et suivi de la qualite de vie au travail</p></div>
+              </a>
+              <a href="/quiz-team-building-entreprise.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(253,121,168,0.12);border-color:rgba(253,121,168,0.2);">&#x1F91D;</div>
+                <div class="nav-dropdown-text"><h4>Cohesion d'equipe</h4><p>Team building digital, quiz, random coffee et evenements internes</p></div>
+              </a>
+              <a href="/boite-a-idees-innovation-entreprise.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(253,203,110,0.12);border-color:rgba(253,203,110,0.2);">&#x1F4A1;</div>
+                <div class="nav-dropdown-text"><h4>Boîte à Idées</h4><p>Innovation participative, votes et suivi des projets</p></div>
+              </a>
+              <a href="/ambassador-boost-entreprise.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(108,92,231,0.12);border-color:rgba(108,92,231,0.2);">&#x1F4E3;</div>
+                <div class="nav-dropdown-text"><h4>Marque Employeur</h4><p>Ambassadeurs internes et programmes de communication engageants</p></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li>
+        <button type="button" aria-expanded="false" aria-haspopup="true">Ressources <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-inner" style="min-width:460px;">
+            <div class="nav-dropdown-section-title">Guides</div>
+            <div class="nav-dropdown-grid">
+              <a href="/blog/engagement-collaborateur-guide-complet.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(108,92,231,0.12);border-color:rgba(108,92,231,0.2);">&#x1F4D6;</div>
+                <div class="nav-dropdown-text"><h4>Guide Engagement</h4><p>Le guide complet 2026</p></div>
+              </a>
+              <a href="/blog/gamification-entreprise-guide.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(0,206,201,0.12);border-color:rgba(0,206,201,0.2);">&#x1F3AE;</div>
+                <div class="nav-dropdown-text"><h4>Guide Gamification</h4><p>Booster l'engagement par le jeu</p></div>
+              </a>
+              <a href="/blog/qvct-qualite-vie-conditions-travail-guide.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(253,121,168,0.12);border-color:rgba(253,121,168,0.2);">&#x1F33F;</div>
+                <div class="nav-dropdown-text"><h4>Guide QVCT</h4><p>Qualite de vie et conditions de travail</p></div>
+              </a>
+              <a href="/blog/cohesion-equipe-distance-guide.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(253,203,110,0.12);border-color:rgba(253,203,110,0.2);">&#x1F310;</div>
+                <div class="nav-dropdown-text"><h4>Cohesion a distance</h4><p>Equipes hybrides et teletravail</p></div>
+              </a>
+            </div>
+            <div class="nav-dropdown-divider"></div>
+            <div class="nav-dropdown-section-title">Contenus</div>
+            <div class="nav-dropdown-grid">
+              <a href="/blog.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(108,92,231,0.12);border-color:rgba(108,92,231,0.2);">&#x270D;&#xFE0F;</div>
+                <div class="nav-dropdown-text"><h4>Blog</h4><p>Tous nos articles et analyses</p></div>
+              </a>
+              <a href="/blog/ice-breaker-animation-reunion-entreprise.html" class="nav-dropdown-item">
+                <div class="nav-dropdown-icon" style="background:rgba(0,206,201,0.12);border-color:rgba(0,206,201,0.2);">&#x1F9CA;</div>
+                <div class="nav-dropdown-text"><h4>30+ Ice Breakers</h4><p>Animations pour vos reunions</p></div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li><a href="/a-propos.html">Entreprise</a></li>
+      <li><a href="/contact.html">Tarifs</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Basculer mode clair/sombre" title="Mode clair / sombre">
+<svg class="theme-toggle-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+<div class="theme-toggle-thumb"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 3Z" fill="white" opacity="0.9"/></svg></div>
+<svg class="theme-toggle-icon-moon" viewBox="0 0 24 24" fill="currentColor" style="color:var(--text-tertiary)"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 3Z"/></svg>
+</button>
+<a href="/contact.html" class="nav-cta">Demander une demo</a>
+    </div>
+  </nav>
+
+  <main>
+<section class="hero">
+  <div class="hero-badge"><span class="hero-badge-highlight">Guide</span><span>Sondage collaborateurs</span></div>
+  <h1>Sondage anonyme des salariés : garantir l'anonymat et <span class="gradient-text">respecter le RGPD</span></h1>
+  <p class="hero-subtitle">Anonyme ou confidentiel, seuil minimum de répondants, commentaires libres, information des salariés, rôle du CSE : ce que disent la CNIL et le Code du travail, et les bonnes pratiques pour que vos collaborateurs répondent franchement.</p>
+  <p class="anon-date">Publié le <time datetime="2026-12-22">22 décembre 2026</time></p>
+  <div class="hero-actions"><a href="#bonnes-pratiques" class="btn btn-primary">Voir les bonnes pratiques</a><a href="#seuil" class="btn btn-ghost">Le seuil d'anonymat</a></div>
+</section>
+
+<section class="section anon-article" id="en-bref">
+  <h2>L'essentiel en 30 secondes</h2>
+  <ul>
+    <li>Un sondage n'est anonyme que si personne ne peut, en pratique, retrouver qui a répondu, même par recoupement. Sinon, il est confidentiel et le RGPD s'applique.</li>
+    <li>Le seuil minimum de répondants n'est fixé par aucun texte : c'est une bonne pratique, à compléter par des critères démographiques larges et des commentaires relus.</li>
+    <li>Les salariés doivent être informés avant la collecte : finalité, base légale, destinataires, durée de conservation, droits.</li>
+    <li>Ne posez pas de questions sur l'état de santé de chacun : une enquête sur les risques psychosociaux interroge les conditions de travail.</li>
+    <li>Dans les entreprises d'au moins 50 salariés, certains outils doivent être présentés au CSE avant leur mise en place.</li>
+  </ul>
+</section>
+
+<section class="section anon-article" id="anonyme-ou-confidentiel">
+  <h2>Anonyme ou confidentiel : quelle différence ?</h2>
+  <p>Dans les invitations à une enquête de satisfaction des salariés, « anonyme » et « confidentiel » sont souvent confondus. Ce n'est ni la même promesse, ni le même régime juridique.</p>
+  <p><strong>Un sondage anonyme</strong> rend impossible, en pratique et de façon irréversible, l'identification de la personne qui a répondu. C'est la définition de l'anonymisation retenue par la CNIL : les réponses ne sont alors plus des données personnelles et le RGPD ne s'y applique plus.</p>
+  <p><strong>Un sondage confidentiel</strong> conserve un moyen de relier une réponse à une personne : identifiant, lien de réponse unique, fichier de correspondance, ou combinaison de critères qui ne correspond qu'à un seul salarié. L'organisateur s'engage à ne pas faire ce lien, mais il reste possible. C'est de la pseudonymisation : les données restent personnelles et le RGPD s'applique pleinement.</p>
+  <div class="anon-table-wrap">
+    <table class="anon-table">
+      <caption>Anonyme ou confidentiel : les différences en pratique</caption>
+      <thead>
+        <tr><th scope="col">Critère</th><th scope="col">Sondage anonyme</th><th scope="col">Sondage confidentiel</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Peut-on relier une réponse à une personne ?</th><td>Non, par aucun moyen raisonnable</td><td>Oui, mais l'accès à ce lien est restreint</td></tr>
+        <tr><th scope="row">Statut au regard du RGPD</th><td>Les réponses anonymisées sortent du champ du RGPD</td><td>Données personnelles pseudonymisées</td></tr>
+        <tr><th scope="row">Droits d'accès et d'effacement</th><td>Ne peuvent plus s'exercer sur les réponses</td><td>S'exercent normalement</td></tr>
+        <tr><th scope="row">À expliquer aux salariés</th><td>Que leurs réponses ne pourront plus être retrouvées</td><td>Qui accède au lien, pourquoi et combien de temps</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>La règle d'or : n'écrivez « anonyme » que si vous pouvez le démontrer. Comme le souligne la CNIL, les garanties offertes aux participants sont aussi ce qui gagne leur confiance, donc leur adhésion.</p>
+</section>
+
+<section class="section anon-article" id="donnee-personnelle">
+  <h2>Pourquoi un sondage « anonyme » peut rester une donnée personnelle</h2>
+  <p>Le RGPD protège toute information relative à une personne identifiable, directement ou indirectement (article 4) : retirer le nom ne suffit pas. Pour la CNIL, des données ne sont anonymes que si l'on ne peut ni isoler une personne (individualisation), ni relier deux informations la concernant (corrélation), ni déduire une information sur elle de façon quasi certaine (inférence). Son exemple d'inférence porte sur un questionnaire : si tous les répondants d'un même profil donnent la même réponse, savoir qu'une personne de ce profil a participé révèle sa réponse.</p>
+  <p>Dans un sondage salariés, quatre portes mènent à la réidentification.</p>
+  <h3>1. Les petits effectifs</h3>
+  <p>Un résultat affiché pour une équipe de trois personnes, ou pour les deux managers d'un site, ne protège personne : chacun sait qui compose le groupe.</p>
+  <h3>2. Les champs croisés</h3>
+  <p>Âge, ancienneté, service, site : chaque critère paraît anodin, mais leur croisement peut désigner une seule personne. Dans sa recommandation sur les enquêtes de mesure de la diversité au travail (avril 2025), la CNIL prend l'exemple d'une juriste de 31 ans arrivée depuis huit mois dans le service juridique : si elle est la seule à cumuler ces caractéristiques, ses réponses sont identifiables. Et un effectif très important ne garantit pas, à lui seul, l'anonymat.</p>
+  <h3>3. Les commentaires libres</h3>
+  <p>Une réponse ouverte peut contenir un prénom, un événement précis (« depuis la réunion de mardi avec mon responsable ») ou une situation que tout le service reconnaît. La CNIL range les commentaires parmi les exemples de données personnelles et recommande, pour les enquêtes de diversité, de limiter les zones de commentaires libres.</p>
+  <h3>4. Les données techniques</h3>
+  <p>Adresse e-mail, lien de réponse unique, adresse IP, journaux de connexion : l'outil lui-même peut garder de quoi relier une réponse à son auteur. Pour les questionnaires de diversité en ligne, la CNIL recommande de séparer les réponses des traces de connexion, et de ne garder un éventuel lien unique (utile contre les doubles réponses) que pendant une durée très limitée.</p>
+  <p>Conséquence : si l'une de ces portes reste ouverte, vos réponses sont des données personnelles et toutes les obligations du RGPD s'appliquent. La CNIL recommande d'ailleurs de ne jamais présumer anonymes des données brutes.</p>
+</section>
+
+<section class="section anon-article" id="seuil">
+  <h2>Le seuil minimum de répondants : une bonne pratique, pas une règle légale</h2>
+  <p>Le seuil d'anonymat consiste à ne jamais afficher le résultat d'un groupe qui compte moins d'un nombre minimal de réponses. Ni le RGPD ni le Code du travail ne fixent ce nombre, et les textes de la CNIL cités ici n'en imposent pas. Sa recommandation sur la diversité évoque seulement la non-communication des résultats sous un certain seuil d'agrégation, et demande que les statistiques ne visent pas un service comptant peu de personnes.</p>
+  <p>Le bon seuil dépend de la taille de vos équipes et du détail recherché. Il s'applique à chaque segment et à chaque combinaison de filtres ; en dessous, le résultat est masqué ou fusionné avec un groupe plus large.</p>
+  <h3>Pourquoi le seuil ne suffit pas à lui seul</h3>
+  <ul>
+    <li><strong>L'unanimité</strong> : si les cinq membres d'une équipe donnent la même note, le résultat révèle la réponse de chacun. C'est le risque d'inférence décrit par la CNIL.</li>
+    <li><strong>La soustraction</strong> : si vous pouvez afficher « Service commercial » (12 réponses) puis « Service commercial hors managers » (10 réponses), la différence isole deux personnes.</li>
+    <li><strong>Les comparaisons dans le temps</strong> : quand une personne quitte une petite équipe, l'écart entre deux vagues peut trahir sa réponse.</li>
+  </ul>
+  <p><strong>Chez Pulse</strong>, le seuil minimum de répondants par segment est défini avec chaque client, en général 5 répondants. Aucun résultat n'est affiché sous ce seuil, et les réponses ne sont jamais accessibles individuellement, même par les administrateurs.</p>
+</section>
+
+<section class="section anon-article" id="bonnes-pratiques">
+  <h2>8 bonnes pratiques pour un sondage collaborateurs vraiment anonyme</h2>
+  <div class="steps">
+    <div class="step"><div class="step-n">1</div><div><h3>Limitez les données démographiques</h3><p>Ne demandez que les critères utiles pour agir : c'est le principe de minimisation (article 5 du RGPD). Comme le recommande la CNIL, préférez des tranches larges (moins de 25 ans, de 25 à 35 ans…), des choix multiples et une option « je ne souhaite pas répondre ». Écartez la date de naissance, l'intitulé exact du poste et tout matricule.</p></div></div>
+    <div class="step"><div class="step-n">2</div><div><h3>Regroupez les petites équipes</h3><p>Avant l'envoi, listez vos segments et leurs effectifs. Fusionnez les équipes trop petites avec une entité voisine : mieux vaut un résultat un peu moins fin qu'un résultat qui expose quelqu'un.</p></div></div>
+    <div class="step"><div class="step-n">3</div><div><h3>Encadrez les commentaires libres</h3><p>Limitez les questions ouvertes et demandez de ne citer ni nom ni situation reconnaissable. Avant toute diffusion, relisez les verbatims et masquez ce qui désigne une personne : prénom, date, lieu, événement précis.</p></div></div>
+    <div class="step"><div class="step-n">4</div><div><h3>N'exportez jamais les réponses individuelles</h3><p>Un fichier ligne par ligne, même sans nom, peut être croisé avec un export du SIRH : la CNIL demande précisément qu'un accès à la base RH ne permette pas de relier les réponses aux salariés. N'exportez que des résultats agrégés.</p></div></div>
+    <div class="step"><div class="step-n">5</div><div><h3>Séparez l'identité des réponses</h3><p>Si l'outil doit savoir qui a déjà répondu, pour ne pas relancer deux fois la même personne, cette information reste technique : invisible des managers et des RH, jamais reliée aux réponses. Pour les enquêtes de diversité, la CNIL déconseille même toute liste de participants servant à des relances individualisées. Les résultats servent à des actions collectives, jamais à une décision individuelle.</p></div></div>
+    <div class="step"><div class="step-n">6</div><div><h3>Fixez une durée de conservation</h3><p>C'est à l'organisme de la définir selon la finalité, rappelle la CNIL. Pour les enquêtes de diversité, elle cite en exemple une durée maximale de six mois après la clôture, qui lui semble suffisante pour analyser les réponses. Les statistiques réellement anonymes peuvent ensuite être gardées sans limite, pour suivre les tendances d'une année sur l'autre.</p></div></div>
+    <div class="step"><div class="step-n">7</div><div><h3>Informez les salariés avant l'envoi</h3><p>Présentez l'objectif, l'usage des résultats et le fonctionnement concret de l'anonymat. Le contenu de la mention d'information est détaillé <a href="#information">ci-dessous</a>.</p></div></div>
+    <div class="step"><div class="step-n">8</div><div><h3>Encadrez votre prestataire</h3><p>L'éditeur qui traite les données pour votre compte et sur vos instructions est sous-traitant (un rôle qui s'apprécie selon les faits, rappelle la CNIL). L'article 28 du RGPD impose de choisir un sous-traitant offrant des garanties suffisantes et de signer un contrat, souvent appelé DPA, qui fixe notamment l'objet, la durée, la finalité et les données traitées. Vérifiez aussi l'hébergement : un transfert hors de l'Union européenne doit être encadré.</p></div></div>
+  </div>
+</section>
+
+<section class="section anon-article" id="information">
+  <h2>Questionnaire anonyme et RGPD : informer les salariés</h2>
+  <p>Le Code du travail interdit de collecter une information concernant personnellement un salarié au moyen d'un dispositif qui n'a pas été porté préalablement à sa connaissance (article L1222-4). Le RGPD détaille le contenu de cette information (article 13). D'après la CNIL, dès que le RGPD s'applique, la mention d'information doit indiquer :</p>
+  <ul>
+    <li>l'identité et les coordonnées de l'organisme responsable, et celles du délégué à la protection des données (DPO) s'il en existe un ;</li>
+    <li>la finalité (mesurer l'engagement, le climat social ou les conditions de travail) et l'usage des résultats ;</li>
+    <li>la base légale du traitement et, s'il s'agit de l'intérêt légitime, l'intérêt poursuivi ;</li>
+    <li>le caractère facultatif de la participation et des réponses ;</li>
+    <li>les destinataires des données, y compris le prestataire qui héberge le sondage ;</li>
+    <li>la durée de conservation des réponses ;</li>
+    <li>les droits des salariés (accès, rectification, effacement, limitation et, selon la base légale, opposition) et la façon de les exercer ;</li>
+    <li>le droit d'introduire une réclamation auprès de la CNIL ;</li>
+    <li>le cas échéant, l'existence d'un transfert de données hors de l'Union européenne et les garanties associées.</li>
+  </ul>
+  <p>Pour les enquêtes de diversité, la CNIL juge l'intérêt légitime plus adapté que le consentement, difficile à mobiliser dans une relation de travail : un raisonnement à examiner avec votre DPO. Si le sondage est anonyme dès la collecte, expliquez que les droits ne pourront plus s'exercer sur des réponses que personne ne peut retrouver. Et répétez l'information : un message avant l'envoi, puis un rappel au moment de répondre, suggère la CNIL.</p>
+</section>
+
+<section class="section anon-article" id="donnees-sensibles">
+  <h2>Santé, opinions : les questions à éviter</h2>
+  <p>L'article 9 du RGPD interdit en principe de traiter les données qui révèlent notamment l'état de santé, les opinions politiques, les convictions religieuses, l'appartenance syndicale, l'origine raciale ou ethnique ou l'orientation sexuelle, sauf exceptions comme le consentement explicite. La CNIL rappelle aussi que l'employeur et le service RH n'ont pas le droit de détenir des informations médicales sur le personnel, sauf accident du travail ou maladie professionnelle. En pratique :</p>
+  <ul>
+    <li>ne demandez ni diagnostic, ni traitement, ni arrêt de travail, ni situation de handicap dans un sondage d'engagement ;</li>
+    <li>interrogez les conditions de travail plutôt que l'état de santé : charge de travail, autonomie, soutien du manager, relations dans l'équipe, sens du travail ;</li>
+    <li>relisez les commentaires libres : un salarié peut y évoquer spontanément sa santé ou son engagement syndical ;</li>
+    <li>si une enquête doit collecter des données sensibles, par exemple pour mesurer la diversité, suivez la recommandation de la CNIL : consentement explicite, tiers de confiance possible, analyse d'impact (AIPD) fortement recommandée.</li>
+  </ul>
+  <h3>Le cas des enquêtes sur les risques psychosociaux</h3>
+  <p>L'employeur doit protéger la santé physique et mentale des travailleurs (article L4121-1 du Code du travail). Il évalue les risques, y compris ceux liés à l'organisation du travail, et transcrit les résultats dans le document unique (articles L4121-3 et R4121-1). Le CSE, s'il existe, et le service de prévention et de santé au travail y contribuent. Le médecin du travail conseille l'employeur, les travailleurs et leurs représentants en matière de prévention (article R4623-1).</p>
+  <p>Une enquête sur les conditions de travail peut éclairer cette démarche si elle reste collective : associez ces acteurs à sa conception et n'en tirez que des résultats agrégés. Voir aussi notre <a href="/blog/qvct-qualite-vie-conditions-travail-guide.html">guide de la QVCT</a>.</p>
+</section>
+
+<section class="section anon-article" id="cse">
+  <h2>Faut-il informer ou consulter le CSE ?</h2>
+  <p>Plusieurs articles du Code du travail peuvent s'appliquer à un sondage collaborateurs, selon ce que permet l'outil et la taille de l'entreprise.</p>
+  <div class="law">
+    <div class="law-hd"><div>Situation</div><div>Ce que prévoit le Code du travail</div></div>
+    <div class="law-row"><div class="law-req">L'outil permet de contrôler l'activité des salariés (entreprises d'au moins 50 salariés)</div><div class="law-do">Le CSE est informé et consulté avant la décision de mise en œuvre (articles L2312-37 et L2312-38).</div></div>
+    <div class="law-row"><div class="law-req">L'outil constitue un traitement automatisé de gestion du personnel (entreprises d'au moins 50 salariés)</div><div class="law-do">Le CSE est informé avant son introduction et de toute modification (article L2312-38).</div></div>
+    <div class="law-row"><div class="law-req">Introduction d'une nouvelle technologie ou aménagement important des conditions de travail (entreprises d'au moins 50 salariés)</div><div class="law-do">Le CSE est informé et consulté (article L2312-8).</div></div>
+    <div class="law-row"><div class="law-req">Enquête liée à l'évaluation des risques professionnels</div><div class="law-do">Le CSE contribue à l'évaluation et il est consulté sur le document unique et ses mises à jour (article L4121-3).</div></div>
+    <div class="law-row"><div class="law-req">Toutes les entreprises</div><div class="law-do">Aucune information personnelle ne peut être collectée par un dispositif dont les salariés n'ont pas été informés au préalable (article L1222-4).</div></div>
+  </div>
+  <p>Le rattachement d'un sondage à ces catégories s'apprécie au cas par cas, avec votre juriste : plus l'outil permet de suivre individuellement la participation ou les réponses, plus la question d'une consultation préalable se pose. Dans tous les cas, la CNIL présente l'association des représentants du personnel comme une bonne pratique : les élus peuvent relire le questionnaire, vérifier le seuil d'anonymat et relayer l'invitation.</p>
+</section>
+
+<section class="section anon-article" id="feedback-continu">
+  <h2>Feedback anonyme des employés en continu : les mêmes principes</h2>
+  <p>Une boîte à idées numérique ou un espace de questions anonymes à la direction posent les mêmes questions : qui voit l'auteur, comment sont modérés les messages qui citent un collègue, combien de temps ils sont conservés. Pour ces usages, découvrez les <a href="/ask-the-board-entreprise.html">questions anonymes à la direction</a> et la <a href="/boite-a-idees-innovation-entreprise.html">boîte à idées collaborative</a> de Pulse. Le même raisonnement vaut pour le <a href="/360-feedback-entreprise.html">feedback 360°</a>, où chaque personne n'est évaluée que par quelques collègues.</p>
+</section>
+
+<section class="section anon-article" id="pulse">
+  <h2>Comment Pulse protège l'anonymat de vos sondages</h2>
+  <p>Pulse est un <a href="/sondage-collaborateurs-entreprise.html">logiciel de sondage pulse</a> conçu pour que vos collaborateurs répondent en confiance.</p>
+  <ul>
+    <li>Les résultats ne sont jamais accessibles individuellement, même par les administrateurs.</li>
+    <li>Le seuil minimum de répondants par segment est défini avec vous, en général 5 : aucun résultat n'est affiché en dessous.</li>
+    <li>Les réponses sont chiffrées, les données hébergées en Europe, et un accord de traitement des données (DPA) figure dans le contrat.</li>
+    <li>Tableaux de bord segmentés par équipe, site ou département, alertes sur les signaux faibles, analyse des commentaires par l'IA.</li>
+    <li>Réponse en un clic dans Microsoft Teams ou Slack, compatible SharePoint : 85&nbsp;% de participation moyenne constatée chez les clients Pulse (donnée Pulse).</li>
+  </ul>
+  <p>Pour préparer votre questionnaire, lisez notre <a href="/blog/enquete-pulse-guide.html">guide de l'enquête pulse</a> et téléchargez le <a href="/modeles/questionnaire-enquete-pulse.html">modèle de questionnaire pulse</a>.</p>
+</section>
+
+<div class="cta-section"><h2>Des sondages anonymes, des réponses franches</h2><p>Seuil d'anonymat par segment, réponses chiffrées, hébergement en Europe : découvrez notre <a href="/sondage-collaborateurs-entreprise.html">outil de sondage collaborateurs anonyme</a> ou <a href="/contact.html">demandez une démo</a>.</p><a href="/sondage-collaborateurs-entreprise.html" class="btn btn-primary">Découvrir le logiciel de sondage Pulse</a></div>
+
+<section class="section anon-article" id="sources">
+  <h2>Sources</h2>
+  <p class="anon-note">Contenu informatif, à jour au 22 décembre 2026. Il ne remplace pas un conseil juridique adapté à votre situation : faites valider votre démarche par votre DPO ou votre juriste.</p>
+  <h3>CNIL</h3>
+  <ul>
+    <li><a href="https://www.cnil.fr/sites/cnil/files/2025-06/recommandation_mesure_de_la_diversite_au_travail.pdf" rel="noopener" target="_blank">Recommandation relative aux enquêtes de mesure de la diversité au travail</a> (délibération n°&nbsp;2025-028 du 10 avril 2025) et sa <a href="https://www.cnil.fr/fr/recommandation-mesure-diversite-travail" rel="noopener" target="_blank">page de présentation</a> (10 juin 2025)</li>
+    <li><a href="https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles" rel="noopener" target="_blank">L'anonymisation de données personnelles</a></li>
+    <li><a href="https://www.cnil.fr/fr/identifier-les-donnees-personnelles" rel="noopener" target="_blank">Identifier les données personnelles</a></li>
+    <li><a href="https://www.cnil.fr/fr/conformite-rgpd-information-des-personnes-et-transparence" rel="noopener" target="_blank">Conformité RGPD : comment informer les personnes et assurer la transparence ?</a></li>
+    <li><a href="https://www.cnil.fr/fr/passer-laction/les-durees-de-conservation-des-donnees" rel="noopener" target="_blank">Les durées de conservation des données</a></li>
+    <li><a href="https://www.cnil.fr/fr/definition/donnee-sensible" rel="noopener" target="_blank">Donnée sensible</a> et <a href="https://www.cnil.fr/fr/cnil-direct/question/donnees-sur-la-sante-un-employeur-peut-il-les-connaitre" rel="noopener" target="_blank">Données sur la santé : un employeur peut-il les connaître ?</a></li>
+    <li><a href="https://www.cnil.fr/fr/rgpd-comment-bien-identifier-son-role" rel="noopener" target="_blank">Responsable du traitement, sous-traitants : comment bien identifier son rôle ?</a></li>
+    <li><a href="https://www.cnil.fr/fr/transferer-des-donnees-hors-de-lue" rel="noopener" target="_blank">Transférer des données hors de l'UE</a></li>
+  </ul>
+  <h3>RGPD (texte publié sur cnil.fr)</h3>
+  <ul>
+    <li><a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1" rel="noopener" target="_blank">Article 4</a> (définition des données personnelles), <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2" rel="noopener" target="_blank">articles 5 et 9</a> (principes, données sensibles), <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3" rel="noopener" target="_blank">article 13</a> (information des personnes), <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4" rel="noopener" target="_blank">article 28</a> (sous-traitant)</li>
+  </ul>
+  <h3>Code du travail</h3>
+  <ul>
+    <li><a href="https://code.travail.gouv.fr/code-du-travail/l1222-4" rel="noopener" target="_blank">Article L1222-4</a> (information préalable des salariés)</li>
+    <li><a href="https://code.travail.gouv.fr/code-du-travail/l2312-8" rel="noopener" target="_blank">Article L2312-8</a>, <a href="https://code.travail.gouv.fr/code-du-travail/l2312-37" rel="noopener" target="_blank">article L2312-37</a> et <a href="https://code.travail.gouv.fr/code-du-travail/l2312-38" rel="noopener" target="_blank">article L2312-38</a> (information et consultation du CSE), et la fiche du ministère du Travail <a href="https://code.travail.gouv.fr/fiche-ministere-travail/cse-information-et-consultation" rel="noopener" target="_blank">L'information et la consultation du CSE</a></li>
+    <li><a href="https://code.travail.gouv.fr/code-du-travail/l4121-1" rel="noopener" target="_blank">Article L4121-1</a>, <a href="https://code.travail.gouv.fr/code-du-travail/l4121-3" rel="noopener" target="_blank">article L4121-3</a> et <a href="https://code.travail.gouv.fr/code-du-travail/r4121-1" rel="noopener" target="_blank">article R4121-1</a> (prévention et évaluation des risques), <a href="https://code.travail.gouv.fr/code-du-travail/r4623-1" rel="noopener" target="_blank">article R4623-1</a> (missions du médecin du travail)</li>
+  </ul>
+</section>
+
+  <section class="section" id="faq">
+    <h2>Questions fréquentes</h2>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Un sondage anonyme est-il soumis au RGPD ?</div><div class="faq-answer"><p>Si les réponses sont réellement anonymes, c'est-à-dire si personne ne peut, en pratique et de façon irréversible, retrouver qui a répondu, même par recoupement, la CNIL considère qu'elles ne sont plus des données personnelles : le RGPD ne s'y applique plus. En revanche, l'envoi des invitations, les journaux de connexion ou les critères de segmentation peuvent constituer des données personnelles. Et si une réidentification reste possible (petite équipe, critères croisés, commentaire reconnaissable), le sondage est seulement confidentiel : base légale, information des salariés, durée de conservation, sécurité et contrat avec le prestataire s'imposent.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">À partir de combien de répondants un résultat est-il anonyme ?</div><div class="faq-answer"><p>Aucun texte ne fixe ce nombre : ni le RGPD, ni le Code du travail, ni les recommandations de la CNIL consultées pour ce guide. Le seuil minimum de répondants est une bonne pratique, à adapter à la taille des équipes et à appliquer à chaque segment et à chaque combinaison de filtres. Chez Pulse, il est défini avec chaque client, en général 5 répondants par segment, et aucun résultat n'est affiché en dessous. Un seuil ne suffit pas seul : si tous les membres d'un groupe donnent la même réponse, ou si deux segments ne diffèrent que de quelques personnes, des réponses individuelles peuvent se déduire.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">L'employeur peut-il savoir qui a répondu à un sondage anonyme ?</div><div class="faq-answer"><p>Cela dépend de l'outil et de son paramétrage. Ce qui doit rester impossible, c'est de relier une réponse à une personne. Si l'outil sait techniquement qui a déjà répondu, par exemple pour éviter les relances inutiles, cette information ne doit être visible ni des managers ni des RH. Pour les enquêtes de diversité, la CNIL déconseille même de tenir une liste des participants et des non-participants à des fins de relance individualisée. Chez Pulse, les réponses ne sont jamais accessibles individuellement, même par les administrateurs.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Faut-il informer les salariés avant de lancer un sondage ?</div><div class="faq-answer"><p>Oui. L'article L1222-4 du Code du travail interdit de collecter une information concernant personnellement un salarié par un dispositif qui n'a pas été porté préalablement à sa connaissance. Lorsque le RGPD s'applique, la mention d'information indique notamment l'organisme responsable, la finalité, la base légale, le caractère facultatif des réponses, les destinataires, la durée de conservation et les droits des salariés (article 13 du RGPD). Si le sondage est anonyme dès la collecte, la CNIL recommande d'expliquer que les droits ne pourront plus s'exercer sur les réponses.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Faut-il consulter le CSE avant un sondage collaborateurs ?</div><div class="faq-answer"><p>Dans les entreprises d'au moins 50 salariés, le CSE est informé et consulté avant la mise en œuvre de moyens ou techniques permettant un contrôle de l'activité des salariés, et informé avant l'introduction de traitements automatisés de gestion du personnel (article L2312-38 du Code du travail). Il est aussi informé et consulté sur l'introduction de nouvelles technologies et les aménagements importants des conditions de travail (article L2312-8). Le rattachement d'un sondage à ces cas s'apprécie au cas par cas. Associer les élus dès la conception reste une bonne pratique, citée par la CNIL dans sa recommandation sur les enquêtes de diversité.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Peut-on poser des questions sur la santé dans un sondage salariés ?</div><div class="faq-answer"><p>Il vaut mieux l'éviter. Les données de santé sont des données sensibles dont le traitement est interdit par principe (article 9 du RGPD), sauf exceptions comme le consentement explicite. La CNIL rappelle que l'employeur et le service RH n'ont pas le droit de détenir des informations médicales sur le personnel, sauf accident du travail ou maladie professionnelle. Une enquête sur les risques psychosociaux interroge plutôt les conditions de travail (charge, autonomie, soutien, relations), avec le CSE et le service de prévention et de santé au travail, et ne produit que des résultats agrégés.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Combien de temps conserver les réponses d'un sondage collaborateurs ?</div><div class="faq-answer"><p>Aucun texte ne fixe de durée pour un sondage d'engagement : l'organisme la définit en fonction de la finalité, rappelle la CNIL. Pour les enquêtes de mesure de la diversité, la CNIL donne l'exemple d'une durée maximale de six mois après la clôture, qu'elle juge suffisante pour analyser les réponses. Les résultats statistiques réellement anonymes peuvent ensuite être conservés sans limite de durée.</p></div></div>
+    <div class="faq-item"><div class="faq-question" onclick="this.parentElement.classList.toggle('open')">Les commentaires libres d'un sondage anonyme sont-ils vraiment anonymes ?</div><div class="faq-answer"><p>Pas toujours. Un commentaire peut contenir un prénom, un événement précis ou une situation que tout le service reconnaît. La CNIL range les commentaires parmi les données personnelles et recommande, pour les enquêtes de diversité, de limiter les zones de commentaires libres. Limitez le nombre de questions ouvertes, demandez aux répondants de ne citer personne, relisez les verbatims et masquez les éléments identifiants avant toute diffusion.</p></div></div>
+  </section>
+  </main>
+
+  <section style="max-width:900px;margin:40px auto 60px;padding:0 24px;">
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-size:1.3rem;font-weight:700;color:var(--text-primary);margin-bottom:20px;text-align:center;">Mieux écouter vos collaborateurs</h2>
+    <div class="also">
+      <a href="/sondage-collaborateurs-entreprise.html">Logiciel de sondage collaborateurs</a>
+      <a href="/blog/enquete-pulse-guide.html">Guide de l&#x27;enquête pulse</a>
+      <a href="/modeles/questionnaire-enquete-pulse.html">Modèle de questionnaire pulse</a>
+      <a href="/enps-employee-net-promoter-score-entreprise.html">eNPS</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Pulse. Tous droits réservés. | <a href="/">Accueil</a> &middot; <a href="/solutions-cse-comite-entreprise.html">Solutions CSE</a> &middot; <a href="/sondage-collaborateurs-entreprise.html">Sondage Collaborateurs</a> &middot; <a href="/blog.html">Blog</a> &middot; <a href="/contact.html">Contact</a></p>
+    <p style="margin-top:8px;"><a href="/mentions-legales.html" style="color: #8892ab; font-size: 13px; text-decoration: none;">Mentions légales</a> · <a href="/politique-confidentialite.html" style="color: #8892ab; font-size: 13px; text-decoration: none;">Politique de confidentialité</a></p>
+  </footer>
+
+  <script>
+  /* Formulaires Pulse Vote : e-mail via Web3Forms + copie dans Supabase (lead_submissions → CRM).
+     Le préfixe « [Pulse Vote] » du message permet au CRM d'étiqueter le produit automatiquement. */
+  (function () {
+    'use strict';
+    var SUPABASE_URL = 'https://iaaeerenmfyatlbtqylp.supabase.co';
+    var SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlhYWVlcmVubWZ5YXRsYnRxeWxwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzMyMzA5NTMsImV4cCI6MjA4ODgwNjk1M30.TOwlijdWVUYZ3KxTB-c-aMaaJ0WszsxWQCnsvREQr3M';
+    var WEB3FORMS_KEY = '4a1e524d-a32d-4758-b892-f84523dbc1c6';
+
+    function logToSupabase(row) {
+      return fetch(SUPABASE_URL + '/rest/v1/lead_submissions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'apikey': SUPABASE_KEY, 'Authorization': 'Bearer ' + SUPABASE_KEY, 'Prefer': 'return=minimal' },
+        body: JSON.stringify(row)
+      }).catch(function (e) { console.warn('[Lead] copie Supabase impossible', e); });
+    }
+
+    function wire(formId, okId, opts) {
+      var form = document.getElementById(formId);
+      if (!form) return;
+      var btn = form.querySelector('button[type="submit"]');
+      var err = form.querySelector('.form-error');
+      var ok = document.getElementById(okId);
+      var label = btn.textContent;
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        err.style.display = 'none';
+        var invalid = false;
+        form.querySelectorAll('[required]').forEach(function (el) {
+          var bad = !el.value.trim() || (el.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
+          el.classList.toggle('invalid', bad);
+          if (bad) invalid = true;
+        });
+        if (invalid) { err.textContent = opts.invalidText; err.style.display = 'block'; return; }
+
+        btn.disabled = true;
+        btn.textContent = 'Envoi en cours…';
+        var data = Object.fromEntries(new FormData(form));
+        var message = opts.message(data);
+        var payload = Object.assign({ access_key: WEB3FORMS_KEY, subject: opts.subject, from_name: 'Page sondage collaborateurs — pulsework.app' }, data, { Message: message });
+        var row = {
+          prenom: data.Prenom || '', nom: data.Nom || '', email: (data.Email || '').trim(), entreprise: data.Entreprise || '',
+          taille_entreprise: data['Taille entreprise'] || '', message: message,
+          user_agent: navigator.userAgent, referrer: document.referrer || null, created_at: new Date().toISOString()
+        };
+
+        try {
+          var res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload)
+          });
+          var json = await res.json();
+          if (!(res.ok && json.success)) throw new Error(json.message || 'Échec de l\'envoi');
+          row.web3forms_status = 'success'; row.web3forms_error = null;
+          logToSupabase(row);
+          form.style.display = 'none'; ok.classList.add('show');
+        } catch (ex) {
+          row.web3forms_status = 'error'; row.web3forms_error = ex.message;
+          await logToSupabase(row);
+          if (opts.alwaysSucceed) { form.style.display = 'none'; ok.classList.add('show'); return; }
+          btn.disabled = false; btn.textContent = label;
+          err.innerHTML = opts.errorHtml; err.style.display = 'block';
+        }
+      });
+    }
+
+    wire('demoForm', 'demoOk', {
+      subject: 'Nouveau lead Pulse Vote (vote électronique CSE)',
+      invalidText: 'Merci de renseigner votre prénom, votre nom, un e-mail professionnel valide et votre entreprise.',
+      errorHtml: 'Une erreur est survenue. Merci de réessayer ou de nous écrire à <a href="mailto:pulsework@pulsework.app">pulsework@pulsework.app</a>.',
+      message: function (d) {
+        var parts = ['[Pulse Vote] Demande de démo'];
+        if (d['Echeance des elections']) parts.push('Prochaines élections : ' + d['Echeance des elections']);
+        if (d.Message && d.Message.trim()) parts.push('Besoin : ' + d.Message.trim());
+        return parts.join(' · ');
+      }
+    });
+
+    // La plaquette reste téléchargeable même si l'e-mail de notification échoue (le lead est copié dans Supabase).
+    wire('plaquetteForm', 'plaquetteOk', {
+      subject: 'Téléchargement de la plaquette Pulse Vote',
+      invalidText: 'Merci de renseigner votre prénom, un e-mail professionnel valide et votre entreprise.',
+      alwaysSucceed: true,
+      message: function () { return '[Pulse Vote] Téléchargement de la plaquette PDF'; }
+    });
+  })();
+  </script>
+<script src="/pulse-analytics.js" defer></script>
+<script src="/assets/js/nav-shared.js?v=3" defer></script>
+</body>
+</html>

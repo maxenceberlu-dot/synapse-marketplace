@@ -35,6 +35,7 @@ Pulse combine trois piliers sur une plateforme unifiee :
 
 ### Sondage Collaborateurs
 **URL** : https://www.pulsework.app/sondage-collaborateurs-entreprise.html
+**Ressources** : guide de l'enquete pulse (https://www.pulsework.app/blog/enquete-pulse-guide.html), modele de questionnaire avec 70 questions (https://www.pulsework.app/modeles/questionnaire-enquete-pulse.html), sondage anonyme et RGPD (https://www.pulsework.app/blog/sondage-anonyme-salaries-rgpd.html)
 
 Application de sondage collaborateurs anonyme pour entreprises. Permet de creer des pulse surveys (sondages courts recurrents), des enquetes de satisfaction, des barometres sociaux et des sondages eNPS (Employee Net Promoter Score).
 

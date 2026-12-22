@@ -570,6 +570,8 @@
           };
           // Les formulaires de la page Pulse Vote préfixent leur message par « [Pulse Vote] »
           if (/^\[Pulse Vote\]/.test(s.message || '')) row.produit = "Vote électronique d'entreprise";
+          // Les pages sondage collaborateurs préfixent leur message par « [Sondage collaborateurs] »
+          else if (/^\[Sondage collaborateurs\]/.test(s.message || '')) row.produit = 'Sondages Collaborateurs';
           return row;
         });
       if (!toImport.length) return 0;
