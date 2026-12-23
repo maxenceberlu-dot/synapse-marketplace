@@ -250,14 +250,14 @@ Boite a idees collaborative orientee resolution de problemes : proposer des solu
 ### DEI — Diversite, Equite, Inclusion
 **URL** : https://www.pulsework.app/diversite-inclusion-dei-entreprise.html
 
-Mesure de l'inclusion ressentie, animation des groupes-reseaux d'affinite (ERG), reporting CSRD. Compatible Teams, Slack.
+Mesure de l'inclusion ressentie, animation des groupes-reseaux d'affinite (ERG), donnees exportables pour le rapport de durabilite (CSRD). Compatible Teams, Slack.
 
 ---
 
 ### RSE & Volontariat
 **URL** : https://www.pulsework.app/engagement-rse-volontariat-entreprise.html
 
-Missions associatives, suivi des heures de volontariat et du mecenat de competences, dons, reporting CSRD. Compatible Teams, Slack.
+Missions associatives, suivi des heures de volontariat et du mecenat de competences, dons, tableau de bord exportable pour le rapport RSE ou de durabilite. Compatible Teams, Slack.
 
 ---
 
@@ -360,7 +360,7 @@ Pages de comparaison detaillees entre Pulse et les principales plateformes concu
 - [Guide Pronostics Coupe du Monde 2026](https://www.pulsework.app/blog/guide-complet-pronostics-coupe-du-monde-2026-entreprise.html) : Organiser un concours de pronostics en entreprise.
 - [Checklist Animation Coupe du Monde 2026 pour DRH](https://www.pulsework.app/blog/animation-coupe-du-monde-2026-entreprise-checklist-drh.html) : Checklist J-30 : calendrier, budget, communication, plateforme, lots, RGPD.
 - [Comparatif apps de pronostics entreprise](https://www.pulsework.app/blog/comparatif-application-pronostics-entreprise.html) : Pulse vs Excel vs WhatsApp vs MonProno vs Google Forms.
-- [Guide DEI et reporting CSRD](https://www.pulsework.app/blog/diversite-equite-inclusion-dei-csrd-guide-drh.html) : Mesure de l'inclusion, animation des ERG, reporting CSRD obligatoire 2026.
+- [Guide DEI et reporting CSRD](https://www.pulsework.app/blog/diversite-equite-inclusion-dei-csrd-guide-drh.html) : Mesure de l'inclusion, animation des ERG, ce que la CSRD demande sur la diversite apres la directive Omnibus.
 - [eNPS : calcul et benchmark](https://www.pulsework.app/blog/enps-calcul-benchmark-entreprise.html) : Formule de calcul, exemple chiffre, benchmark sectoriel, 7 leviers d'amelioration.
 - [12 idees d'animation pour evenement sportif](https://www.pulsework.app/blog/idees-animation-entreprise-evenement-sportif.html) : Pronostics, quiz, diffusion de matchs pour CDM 2026, Euro, JO.
 - [Guide Microlearning](https://www.pulsework.app/blog/microlearning-formation-continue-collaborateurs-guide.html) : Methode 30 secondes/jour, cas d'usage RGPD, cybersecurite, valeurs.
@@ -371,7 +371,7 @@ Pages de comparaison detaillees entre Pulse et les principales plateformes concu
 - [Pronostics Euro de football en entreprise](https://www.pulsework.app/blog/pronostics-euro-football-entreprise.html) : Le 2e evenement sportif le plus suivi, app cle en main Teams & Slack.
 - [Pronostics Ligue des Champions en entreprise](https://www.pulsework.app/blog/pronostics-ligue-des-champions-entreprise.html) : Calendrier UCL, regles, classements, app cle en main.
 - [Reconnaissance entre pairs : comparatif Bonusly](https://www.pulsework.app/blog/reconnaissance-collaborateurs-bonusly-alternative-comparatif.html) : Guide pratique, comparatif de 7 outils (Bonusly, Achievers, Pulse...) et ce qui fait varier le coût d'un outil de reconnaissance.
-- [RSE et volontariat des collaborateurs](https://www.pulsework.app/blog/rse-volontariat-collaborateurs-csrd-guide.html) : Volontariat, mecenat de competences, reporting CSRD obligatoire.
+- [RSE et volontariat des collaborateurs](https://www.pulsework.app/blog/rse-volontariat-collaborateurs-csrd-guide.html) : Volontariat, mecenat de competences, qui est concerne par la CSRD et place volontaire du volontariat dans le rapport.
 - [ROI du team building sportif](https://www.pulsework.app/blog/team-building-sportif-entreprise-roi.html) : Metriques cles, resultats concrets, meilleures pratiques.
 - [Tous les articles](https://www.pulsework.app/blog.html)
 
