@@ -1221,6 +1221,21 @@
           </div>
 
           <div class="form-group">
+            <label for="source">Comment nous avez-vous connus ?</label>
+            <select id="source" name="Source">
+              <option value="" selected>Sélectionnez</option>
+              <option>Recherche Google</option>
+              <option>ChatGPT ou une autre IA</option>
+              <option>LinkedIn</option>
+              <option>Comparateur de logiciels (Capterra, G2, La Fabrique du Net…)</option>
+              <option>Article ou média RH / CSE</option>
+              <option>Recommandation d'un collègue ou d'un client</option>
+              <option>Salon ou événement</option>
+              <option>Autre</option>
+            </select>
+          </div>
+
+          <div class="form-group">
             <label for="message">Parlez-nous de votre projet</label>
             <textarea id="message" name="Message" placeholder="Quelles applications vous intéressent ? Quels sont vos objectifs d'engagement ?"></textarea>
           </div>
@@ -1406,7 +1421,7 @@
               email: payload.Email || '',
               entreprise: payload.Entreprise || '',
               taille_entreprise: payload['Taille entreprise'] || '',
-              message: payload.Message || '',
+              message: (payload.Message || '') + (payload.Source ? ' · Connu via : ' + payload.Source : ''),
               web3forms_status: status,
               web3forms_error: error || null,
               user_agent: navigator.userAgent,

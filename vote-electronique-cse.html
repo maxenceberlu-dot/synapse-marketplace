@@ -888,6 +888,19 @@
                 <option>Pas d'élection prévue (votes en séance, référendum)</option>
               </select>
             </div>
+            <div class="fg full"><label for="d-source">Comment nous avez-vous connus ?</label>
+              <select id="d-source" name="Source">
+                <option value="" selected>Sélectionnez</option>
+                <option>Recherche Google</option>
+                <option>ChatGPT ou une autre IA</option>
+                <option>LinkedIn</option>
+                <option>Comparateur de logiciels (Capterra, G2, La Fabrique du Net…)</option>
+                <option>Article ou média RH / CSE</option>
+                <option>Recommandation d'un collègue ou d'un client</option>
+                <option>Salon ou événement</option>
+                <option>Autre</option>
+              </select>
+            </div>
             <div class="fg full"><label for="d-message">Votre besoin</label><textarea id="d-message" name="Message" placeholder="Nombre de collèges, sites, contexte particulier…"></textarea></div>
           </div>
           <button type="submit" class="btn btn-primary form-submit">Demander ma démo</button>
@@ -1013,6 +1026,7 @@
         var parts = ['[Pulse Vote] Demande de démo'];
         if (d['Echeance des elections']) parts.push('Prochaines élections : ' + d['Echeance des elections']);
         if (d.Message && d.Message.trim()) parts.push('Besoin : ' + d.Message.trim());
+        if (d.Source) parts.push('Connu via : ' + d.Source);
         return parts.join(' · ');
       }
     });
