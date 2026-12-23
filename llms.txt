@@ -18,6 +18,7 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 - [Simulateur de repartition des sieges CSE](https://www.pulsework.app/outils/simulateur-repartition-sieges-cse.html): Outil gratuit de calcul des sieges par liste (quotient electoral puis plus forte moyenne).
 - [Modele d'accord de vote electronique CSE](https://www.pulsework.app/modeles/accord-vote-electronique-cse.html): Modele complet d'accord d'entreprise pour mettre en place le vote electronique (texte en ligne et version Word).
 - [Prix du vote electronique CSE](https://www.pulsework.app/blog/prix-vote-electronique-cse.html): Guide des tarifs du vote electronique pour les elections du CSE (prix publics releves en decembre 2026, criteres de devis).
+- [Comparatif des prestataires de vote electronique CSE 2027](https://www.pulsework.app/blog/meilleurs-logiciels-vote-electronique-cse-2027.html): Criteres legaux, tableau de 9 solutions (dont Pulse Vote) et fiches sourcees, publie par Pulse.
 - [Jurisprudence du vote electronique CSE 2025-2026](https://www.pulsework.app/blog/vote-electronique-cse-jurisprudence-2026.html): Decisions recentes de la Cour de cassation sur le vote electronique aux elections du CSE (accord avant le protocole preelectoral, expertise du deploiement, notice) et recommandation CNIL 2026.
 - [PV des elections du CSE, quorum et second tour](https://www.pulsework.app/blog/pv-election-cse-second-tour-quorum.html): Guide pratique du proces-verbal (cerfa), du quorum, du second tour et du PV de carence.
 - [Referendum d'entreprise en ligne](https://www.pulsework.app/referendum-entreprise-vote-en-ligne.html): Organiser un referendum d'entreprise par vote electronique avec Pulse Vote (cas prevus par le Code du travail, majorites, deroule).
@@ -51,6 +52,8 @@ Pulse aide les entreprises a ecouter, comprendre et engager leurs collaborateurs
 
 ## Blog & Ressources
 
+- [Comparatif des logiciels de barometre social 2027](https://www.pulsework.app/blog/meilleurs-logiciels-barometre-social-2027.html): 8 logiciels compares (anonymat, resultats par site, hebergement, langue), publie par Pulse avec sources datees.
+- [Comparatif des logiciels d'enquete pulse et d'engagement 2027](https://www.pulsework.app/blog/meilleurs-logiciels-enquete-pulse-engagement-2027.html): 9 logiciels compares (eNPS, anonymat, Teams et Slack, hebergement), publie par Pulse avec sources datees.
 - [Guide Complet Engagement Collaborateur](https://www.pulsework.app/blog/engagement-collaborateur-guide-complet.html): Guide exhaustif sur l'engagement collaborateur en 2026 : definition, leviers, strategies et outils.
 - [eNPS Calcul & Benchmark](https://www.pulsework.app/blog/enps-calcul-benchmark-entreprise.html): Comment calculer son eNPS (formule, exemple chiffre, benchmark sectoriel France et monde).
 - [Enquete pulse : le guide complet](https://www.pulsework.app/blog/enquete-pulse-guide.html): Definition de l'enquete pulse (pulse survey), difference avec le barometre social et l'eNPS, frequence, nombre de questions, taux de participation, methode en etapes.
