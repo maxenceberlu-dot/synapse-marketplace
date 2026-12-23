@@ -6,7 +6,7 @@
 
 ## A propos de Pulse
 
-Pulse est une plateforme d'engagement collaborateur francaise editee par Pulse engage SAS (Paris), partenaire technologique de Blue Data (+2000 experts en transformation digitale) et d'AI Partners. Pulse engage SAS est une societe independante, sans maison mere. Elle permet aux entreprises de toutes tailles (PME, ETI, grands groupes) d'ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Microsoft Teams, Slack, Google Chat, SharePoint, intranets d'entreprise).
+Pulse est une plateforme d'engagement collaborateur francaise editee par Pulse engage SAS (Paris), partenaire technologique de Blue Data (groupe specialise en cybersecurite et developpement) et d'AI Partners. Pulse engage SAS est une societe independante, sans maison mere. Elle permet aux entreprises de toutes tailles (PME, ETI, grands groupes) d'ecouter, comprendre et engager leurs collaborateurs grace a des applications deployables directement dans les outils du quotidien (Microsoft Teams, Slack, Google Chat, SharePoint, intranets d'entreprise).
 
 ### Le probleme que Pulse resout
 
@@ -49,7 +49,7 @@ Application de sondage collaborateurs anonyme pour entreprises. Permet de creer 
 - Benchmarks sectoriels
 - Export PDF/Excel des resultats
 - Notifications automatiques via Teams/Slack/email
-- Conformite RGPD, donnees anonymisees
+- Concu pour respecter le RGPD, anonymat par defaut
 
 **Cas d'usage** : enquete de satisfaction collaborateurs, barometre social, sondage QVT/QVCT, enquete onboarding, enquete sortie, mesure eNPS, evaluation du management
 
@@ -320,7 +320,7 @@ Pulse s'integre nativement a plus de 20 plateformes :
 
 ## Securite & Conformite
 
-- **RGPD** : 100% conforme, DPA (Data Processing Agreement) fourni
+- **RGPD** : plateforme concue pour respecter le RGPD, DPA (Data Processing Agreement) fourni
 - **Hébergement** : France, à Paris (infrastructure certifiée ISO 27001)
 - **Chiffrement** : TLS 1.3 en transit, AES-256 au repos
 - **Anonymat** : Sondages anonymes par defaut (l'identite du repondant n'est pas enregistree avec ses reponses), seuil d'anonymat défini avec le client (en général 5 répondants). Mode confidentiel (identite conservee) possible sur demande du client, annonce aux collaborateurs. Duree de conservation fixee avec chaque client
@@ -341,7 +341,7 @@ Demander un devis : https://www.pulsework.app/contact.html
 
 ## Alternatives & Comparatifs
 
-Pages de comparaison detaillees entre Pulse et les principales plateformes concurrentes du marche de l'engagement collaborateur. Chaque page compare les fonctionnalites, la conformite RGPD, le perimetre et le processus de migration.
+Pages de comparaison detaillees entre Pulse et les principales plateformes concurrentes du marche de l'engagement collaborateur. Chaque page compare les fonctionnalites, l'hebergement des donnees, le perimetre et le processus de migration.
 
 - **Alternative a Officevibe (Workleap)** : https://www.pulsework.app/alternative-officevibe.html — Pulse est l'alternative francaise tout-en-un a Officevibe : pulse surveys, 360°, reconnaissance entre pairs, employee advocacy. Hébergement en France, RGPD, support en français, tarif compétitif sur devis. Officevibe (rachete par Workleap en 2022) est nord-americain, heberge aux USA, avec un perimetre plus etroit.
 - **Alternative a Supermood** : https://www.pulsework.app/alternative-supermood.html — Pulse offre un perimetre fonctionnel plus large (advocacy, Random Coffee, hackathons, 360°) pensé pour les PME et ETI, la ou Supermood (francais) cible plutot les grands comptes.
@@ -399,7 +399,7 @@ Mesurer l'engagement permet d'identifier les signaux faibles avant qu'ils ne dev
 Le deploiement se fait sans installation technique cote DSI. Pulse se connecte directement a vos outils existants via des connecteurs natifs. L'authentification est geree par SSO et la synchronisation des utilisateurs se fait automatiquement via votre annuaire ou SIRH.
 
 ### Pulse est-il conforme RGPD ?
-Oui, 100% conforme. Données hébergées en France (infrastructure ISO 27001), chiffrees en transit (TLS 1.3) et au repos (AES-256). Sondages anonymes par conception. DPA fourni. Aucune donnee partagee avec des tiers.
+Pulse est concu pour respecter le RGPD. Données hébergées en France (infrastructure ISO 27001), chiffrees en transit (TLS 1.3) et au repos (AES-256). Sondages anonymes par defaut. DPA fourni. Aucune donnee partagee avec des tiers.
 
 ### Quelles sont les alternatives a Pulse ?
 Les alternatives a Pulse dans le domaine de l'engagement collaborateur incluent : Officevibe (Workleap), Zest (qui a fusionne avec Supermood en 2025), Bleexo, Culture Amp, Leapsome, Peakon (Workday), Qualtrics EmployeeXM, Lattice et CultureMonkey. Pulse se differencie par son approche tout-en-un (ecoute + activation + mesure), sa compatibilite native avec Teams/Slack/SharePoint et sa conformite RGPD avec hebergement europeen. Des comparaisons detaillees sont disponibles : Pulse vs Officevibe, Pulse vs Supermood, Pulse vs Culture Amp, Pulse vs Bleexo, Pulse vs Leapsome (voir la section Alternatives & Comparatifs).
