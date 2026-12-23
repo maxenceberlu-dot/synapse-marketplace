@@ -3,6 +3,8 @@
   "outputDirectory": ".",
   "framework": null,
   "redirects": [
+    { "source": "/pronostics-roland-garros-2026.html", "destination": "/pronostics-roland-garros-entreprise.html", "statusCode": 301 },
+    { "source": "/pronostics-roland-garros-2026", "destination": "/pronostics-roland-garros-entreprise.html", "statusCode": 301 },
     { "source": "/pronostics-entreprise", "destination": "/pronostics-sportifs-entreprise.html", "statusCode": 301 },
     { "source": "/pronostics-entreprise.html", "destination": "/pronostics-sportifs-entreprise.html", "statusCode": 301 },
     { "source": "/application-pronostics-entreprise", "destination": "/pronostics-sportifs-entreprise.html", "statusCode": 301 },
