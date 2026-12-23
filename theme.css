@@ -115,3 +115,18 @@
   left: 7px;
   opacity: 0.4;
 }
+
+/* ============================================================
+ * Logo Pulse Work (battement émeraude, décembre 2026)
+ * ============================================================ */
+.nav-logo .pw-logo { display: block; height: 26px; width: auto; }
+.footer-brand .nav-logo .pw-logo { height: 24px; }
+.pw-logo .pw-line { stroke: #0B1F3A; }
+.pw-logo .pw-pulse { fill: #0B1F3A; }
+.pw-logo .pw-work { fill: #8A93A3; }
+.pw-logo .pw-dot { fill: #10B981; }
+[data-theme="dark"] .pw-logo .pw-line { stroke: #FFFFFF; }
+[data-theme="dark"] .pw-logo .pw-pulse { fill: #FFFFFF; }
+[data-theme="dark"] .pw-logo .pw-work { fill: rgba(255,255,255,0.55); }
+@media (max-width: 768px) { .nav-logo .pw-logo { height: 22px; } }
+@media (max-width: 420px) { .nav-logo .pw-logo { height: 19px; } }
