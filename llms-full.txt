@@ -343,11 +343,11 @@ Demander un devis : https://www.pulsework.app/contact.html
 
 Pages de comparaison detaillees entre Pulse et les principales plateformes concurrentes du marche de l'engagement collaborateur. Chaque page compare les fonctionnalites, la conformite RGPD, le perimetre et le processus de migration.
 
-- **Alternative a Officevibe (Workleap)** : https://www.pulsework.app/alternative-officevibe.html — Pulse est l'alternative francaise tout-en-un a Officevibe : pulse surveys, 360°, reconnaissance entre pairs, employee advocacy. Hébergement en France, RGPD, support en français, tarif sur devis. Officevibe (rachete par Workleap en 2022) est nord-americain, heberge aux USA, avec un perimetre plus etroit.
-- **Alternative a Supermood** : https://www.pulsework.app/alternative-supermood.html — Pulse offre un perimetre fonctionnel plus large (advocacy, Random Coffee, hackathons, 360°) pensé pour les PME et ETI, la ou Supermood (francais) cible les grands comptes avec un tarif premium et un deploiement de 6 a 12 semaines.
+- **Alternative a Officevibe (Workleap)** : https://www.pulsework.app/alternative-officevibe.html — Pulse est l'alternative francaise tout-en-un a Officevibe : pulse surveys, 360°, reconnaissance entre pairs, employee advocacy. Hébergement en France, RGPD, support en français, tarif compétitif sur devis. Officevibe (rachete par Workleap en 2022) est nord-americain, heberge aux USA, avec un perimetre plus etroit.
+- **Alternative a Supermood** : https://www.pulsework.app/alternative-supermood.html — Pulse offre un perimetre fonctionnel plus large (advocacy, Random Coffee, hackathons, 360°) pensé pour les PME et ETI, la ou Supermood (francais) cible plutot les grands comptes.
 - **Alternative a Culture Amp** : https://www.pulsework.app/alternative-culture-amp.html — Pulse est une alternative hébergée en France, deployable nettement plus vite que les 8-16 semaines habituelles chez Culture Amp, avec le module 360° inclus sans surcout. Culture Amp est australien/americain, premium, positionne grands comptes internationaux.
 - **Alternative a Bleexo** : https://www.pulsework.app/alternative-bleexo.html — Pulse est une alternative francaise plus large (employee advocacy, Random Coffee, quiz, hackathons) et accessible aux PME/ETI, la ou Bleexo cible historiquement les ETI 500+ et grands comptes.
-- **Alternative a Leapsome** : https://www.pulsework.app/alternative-leapsome.html — Pulse est l'alternative francaise a la plateforme de performance management berlinoise : 360° inclus, support 100% francais, deployable nettement plus vite que les 6-12 semaines habituelles chez Leapsome. Leapsome est positionne scale-ups internationales avec un tarif premium.
+- **Alternative a Leapsome** : https://www.pulsework.app/alternative-leapsome.html — Pulse est l'alternative francaise a la plateforme de performance management berlinoise : 360° inclus, support 100% francais, deployable nettement plus vite que les 6-12 semaines habituelles chez Leapsome. Leapsome est positionne sur les scale-ups internationales.
 
 ## Blog & Ressources
 
@@ -370,7 +370,7 @@ Pages de comparaison detaillees entre Pulse et les principales plateformes concu
 - [5 raisons d'organiser des pronostics CDM 2026 en entreprise](https://www.pulsework.app/blog/pronostics-coupe-du-monde-2026-entreprise-5-raisons.html) : Team building, engagement, ROI, deploiement rapide.
 - [Pronostics Euro de football en entreprise](https://www.pulsework.app/blog/pronostics-euro-football-entreprise.html) : Le 2e evenement sportif le plus suivi, app cle en main Teams & Slack.
 - [Pronostics Ligue des Champions en entreprise](https://www.pulsework.app/blog/pronostics-ligue-des-champions-entreprise.html) : Calendrier UCL, regles, classements, app cle en main.
-- [Reconnaissance entre pairs : comparatif Bonusly](https://www.pulsework.app/blog/reconnaissance-collaborateurs-bonusly-alternative-comparatif.html) : Guide pratique, ROI, comparatif Bonusly vs Achievers vs Pulse.
+- [Reconnaissance entre pairs : comparatif Bonusly](https://www.pulsework.app/blog/reconnaissance-collaborateurs-bonusly-alternative-comparatif.html) : Guide pratique, comparatif de 7 outils (Bonusly, Achievers, Pulse...) et ce qui fait varier le coût d'un outil de reconnaissance.
 - [RSE et volontariat des collaborateurs](https://www.pulsework.app/blog/rse-volontariat-collaborateurs-csrd-guide.html) : Volontariat, mecenat de competences, reporting CSRD obligatoire.
 - [ROI du team building sportif](https://www.pulsework.app/blog/team-building-sportif-entreprise-roi.html) : Metriques cles, resultats concrets, meilleures pratiques.
 - [Tous les articles](https://www.pulsework.app/blog.html)
