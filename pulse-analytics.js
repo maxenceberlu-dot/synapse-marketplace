@@ -12,7 +12,7 @@
   var HEARTBEAT_MS = 30000;
 
   // Debug logging (set false in production once working)
-  var DEBUG = true;
+  var DEBUG = false;
   function log(msg, data) { if (DEBUG) console.log('[Pulse]', msg, data !== undefined ? data : ''); }
   function logErr(msg, data) { if (DEBUG) console.error('[Pulse]', msg, data !== undefined ? data : ''); }
 
